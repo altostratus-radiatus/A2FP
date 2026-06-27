@@ -1,0 +1,2768 @@
+{
+  "generator": "vatbrain_cpsat.frontier(mode='free')",
+  "mode": "free",
+  "geometry": {
+    "vatbrain_size": 7,
+    "vatbrain_range": 8,
+    "vatbrain_area": 23,
+    "lab_size": 5,
+    "pole_range": 6,
+    "pole_wire_reach": 18.0,
+    "roboport_coverage": 61,
+    "roboport_connect": 59,
+    "blueprint_names": {
+      "lab": "lab",
+      "vatbrain": "vat-brain",
+      "chest": "requester-chest",
+      "pole": "nexelit-power-pole",
+      "roboport": "py-roboport-mk02",
+      "inserter": "bulk-inserter",
+      "long_inserter": "long-handed-inserter"
+    }
+  },
+  "throughput": {
+    "inserter_regular": 27.69,
+    "inserter_long": 3.6,
+    "science_per_lab": 1.349,
+    "cartridge_per_vatbrain": 0.05
+  },
+  "notes": "effects_per_lab drives lab productivity; vatbrains_per_lab (=> cartridges_per_lab_per_s) is the cartridge cost; tiles_per_lab is the footprint. blueprint strings are best-effort (PyAnodons entity names; verify before use).",
+  "frontier": [
+    {
+      "effects_per_lab": 2.75,
+      "vatbrains_per_lab": 0.125,
+      "vatbrains_per_lab_finite": 0.1701,
+      "tiles_per_lab_finite": 42.73,
+      "overlap": 22.0,
+      "tiles_per_lab": 36.0,
+      "tiles_per_lab_with_roboports": 36.1,
+      "cartridges_per_lab_per_s": 0.00625,
+      "cartridges_per_lab_per_s_finite": 0.008507,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 12,
+        "h": 24,
+        "area": 288,
+        "labs": 8,
+        "vatbrains": 1
+      },
+      "counts": {
+        "lab": 8,
+        "vatbrain": 1,
+        "chest": 2,
+        "pole": 3,
+        "inserter": 4,
+        "long_inserter": 5
+      },
+      "roboports_amortized_per_cell": 0.0827,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 6.12,
+        "chest": 0.25,
+        "pole": 0.38,
+        "inserters": 1.12,
+        "empty": 3.12
+      },
+      "render": "VVVVVVVLLLLL\nVVVVVVVLLLLL\nVVVVVVVLLLLL\nVVVVVVVLLLLL\nVVVVVVVLLLLL\nVVVVVVVLLLLL\nVVVVVVVLLLLL\n+.LLLLLLLLLL\n..LLLLL..^..\nLLLLLLL..LLL\nLLLLLLL..LLL\nLLLLLLL..LLL\nLL+LLLLL.LLL\nLLnLLLLL.LLL\nLLLLLLLL..LL\nLLLLLLLL.nLL\nLLLLLLLL..LL\nLLL.wLLLLLLL\nLLL+nLLLLLLL\nLLLLLLLLLL..\nLLLLLLLLLL<c\nLLLLLLLLLL..\nLLLLL<cLLLLL\nLLLLLevLLLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 0,
+          "y": 19
+        },
+        {
+          "kind": "lab",
+          "x": 2,
+          "y": 7
+        },
+        {
+          "kind": "lab",
+          "x": 3,
+          "y": 12
+        },
+        {
+          "kind": "lab",
+          "x": 5,
+          "y": 17
+        },
+        {
+          "kind": "lab",
+          "x": 7,
+          "y": 3
+        },
+        {
+          "kind": "lab",
+          "x": 7,
+          "y": 22
+        },
+        {
+          "kind": "lab",
+          "x": 9,
+          "y": 9
+        },
+        {
+          "kind": "lab",
+          "x": 10,
+          "y": 14
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "long_inserter",
+          "x": 2,
+          "y": 13,
+          "direction": "N"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 4,
+          "y": 17,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 4,
+          "y": 18,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 5,
+          "y": 22,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 5,
+          "y": 23,
+          "direction": "E"
+        },
+        {
+          "kind": "chest",
+          "x": 6,
+          "y": 22
+        },
+        {
+          "kind": "inserter",
+          "x": 6,
+          "y": 23,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 9,
+          "y": 8,
+          "direction": "N"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 9,
+          "y": 15,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 10,
+          "y": 20,
+          "direction": "W"
+        },
+        {
+          "kind": "chest",
+          "x": 11,
+          "y": 20
+        },
+        {
+          "kind": "pole",
+          "x": 3,
+          "y": 18
+        },
+        {
+          "kind": "pole",
+          "x": 2,
+          "y": 12
+        },
+        {
+          "kind": "pole",
+          "x": 0,
+          "y": 7
+        }
+      ],
+      "blueprint": "0eNqdlO1ugyAUhu+F39oIgl+3siyLticrmUWr2LUx3vtoK9pMcLhfROV5fHM4hx4VZQd1w4VEWY+4hBPKXt556AJNyyuBMhaRlKYpS2hAApp4CITkkkOLsrf++XD7EN2pgAZl2EMiP4FylXmhLHXVqr13TY+uKCM75qGbWvGODYO3wMk6Tkc8NdPhOs1GGlMzTtfxWOOWv7N1PB1xZqYjN5pYssfrOMY6vKXwyR+8Pjgcmfl04i+59Ism52JpCUdJaHbgYA5RiU//mIsDHHwuWmik2mDtJnwXeujAG9g/PycmPd6o192G4996atKT/+oTp/Rzcxdd+bXi1W1OiFNsujH2pF8UHROTfx6LBs4dtErq749qXaqj1+QmV+Rag8gaMjB5Y1evHkO3I0s2llbbMXPSp66pcaDLEbi0BAncj2y6WB5qk2yeOgFXKLn06+pbCeuqBPsV8RgKk45s0k03hKWjSLhJp+t4vxCG92H4Ac5BWIw="
+    },
+    {
+      "effects_per_lab": 4.0,
+      "vatbrains_per_lab": 0.2,
+      "vatbrains_per_lab_finite": 0.2469,
+      "tiles_per_lab_finite": 56.3,
+      "overlap": 20.0,
+      "tiles_per_lab": 51.2,
+      "tiles_per_lab_with_roboports": 51.35,
+      "cartridges_per_lab_per_s": 0.01,
+      "cartridges_per_lab_per_s_finite": 0.012346,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 16,
+        "h": 16,
+        "area": 256,
+        "labs": 5,
+        "vatbrains": 1
+      },
+      "counts": {
+        "lab": 5,
+        "vatbrain": 1,
+        "chest": 2,
+        "pole": 2,
+        "inserter": 4,
+        "long_inserter": 2
+      },
+      "roboports_amortized_per_cell": 0.0735,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 9.8,
+        "chest": 0.4,
+        "pole": 0.4,
+        "inserters": 1.2,
+        "empty": 14.4
+      },
+      "render": "VVVVVVV....LLLLL\nVVVVVVV....LLLLL\nVVVVVVV....LLLLL\nVVVVVVV........^\nVVVVVVV+...LLLLL\nVVVVVVV.w.cLLLLL\nVVVVVVV....LLLLL\n.........c>LLLLL\n....LLLLLvwLLLLL\nLLL.LLLLLLLLLLLL\nLLL.LLLLLLLLLLLL\nLLL.LLLLLLLLLLLL\nLLL<LLLLLLLLLLLL\nLLL..+...LLLLLLL\n...........LLLLL\n...........LLLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 4,
+          "y": 8
+        },
+        {
+          "kind": "lab",
+          "x": 9,
+          "y": 9
+        },
+        {
+          "kind": "lab",
+          "x": 11,
+          "y": 4
+        },
+        {
+          "kind": "lab",
+          "x": 11,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 9
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "inserter",
+          "x": 3,
+          "y": 12,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 8,
+          "y": 5,
+          "direction": "W"
+        },
+        {
+          "kind": "chest",
+          "x": 9,
+          "y": 7
+        },
+        {
+          "kind": "inserter",
+          "x": 9,
+          "y": 8,
+          "direction": "S"
+        },
+        {
+          "kind": "chest",
+          "x": 10,
+          "y": 5
+        },
+        {
+          "kind": "inserter",
+          "x": 10,
+          "y": 7,
+          "direction": "E"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 10,
+          "y": 8,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 15,
+          "y": 3,
+          "direction": "N"
+        },
+        {
+          "kind": "pole",
+          "x": 5,
+          "y": 13
+        },
+        {
+          "kind": "pole",
+          "x": 7,
+          "y": 4
+        }
+      ],
+      "blueprint": "0eNqV09FugjAUBuB3OddgKLRQeJVlWUBPZjMsWIrTEN59JQI6KVqvCLT/l/9A6aAoW6yVkBqyDoTGA2R3zzw4oWpEJSFjcZjSNGWcBmFAuQcotdACG8g+uuvN5Uu2hwIVZMQDmR/QWGVeGKWuGrN3YDo4QxZvmAcXsy3YsL73FvHweZyQKU/s+ehFPhrzsT1OHeNkJc9e5OMX9eM5f8q1X6hcyKUylYjsRjIbRVv++EI2qLRZWHVIaCAPdkLh9rpMLSy/jVbJb3+fyx3unuh81JkLns64wmOLjRH97d5cl246uol9ehK4jj9B/LFgYGOJe8PhbM+j26zQteIsJY8dSWiDoze/0exzl49EqHNvdndE/7nc5t7+GolnLIX26+rXvN+6KnGJTzZZOf8kfotLRo4O2mff/wF3XaVf"
+    },
+    {
+      "effects_per_lab": 4.2857,
+      "vatbrains_per_lab": 0.2143,
+      "vatbrains_per_lab_finite": 0.3214,
+      "tiles_per_lab_finite": 60.76,
+      "overlap": 20.0,
+      "tiles_per_lab": 41.14,
+      "tiles_per_lab_with_roboports": 41.26,
+      "cartridges_per_lab_per_s": 0.010714,
+      "cartridges_per_lab_per_s_finite": 0.016071,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 24,
+        "h": 24,
+        "area": 576,
+        "labs": 14,
+        "vatbrains": 3
+      },
+      "counts": {
+        "lab": 14,
+        "vatbrain": 3,
+        "chest": 4,
+        "pole": 5,
+        "inserter": 9,
+        "long_inserter": 8
+      },
+      "roboports_amortized_per_cell": 0.1655,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 10.5,
+        "chest": 0.29,
+        "pole": 0.36,
+        "inserters": 1.21,
+        "empty": 3.79
+      },
+      "render": "VVVVVVV+.LLLLL....LLLLLv\nVVVVVVV..LLLLLLLLLLLLLLL\nVVVVVVV..LLLLLLLLLLLLLLL\nVVVVVVV..LLLLLLLLLLLLLLL\nVVVVVVV.LLLLLsLLLLLLLLLL\nVVVVVVV.LLLLL.LLLLLLLLLL\nVVVVVVV.LLLLLLLLLL+.....\nV...^...LLLLLLLLLLVVVVVV\nV.w+c.e.LLLLLLLLLLVVVVVV\nVLLLLLLLLLL.wLLLLLVVVVVV\nVLLLLLLLLLL..LLLLLVVVVVV\nVLLLLLLLLLLVVVVVVVVVVVVV\nVLLLLLLLLLLVVVVVVVVVVVVV\nVLLLLLLLLLLVVVVVVVVVVVVV\nLLLL^.LLLLLVVVVVVVLLLLLL\nLLLLc>LLLLLVVVVVVVLLLLLL\nLLLL+wLLLLLVVVVVVVLLLLLL\nLLLLs.LLLLLVVVVVVVLLLLLL\nLLLL..LLLLL>LLLLL.LLLLLL\nLLLLLLLLL..nLLLLL...^c>L\nLLLLLLLLL...LLLLL.LLLLLL\nLLLLLLLLL..cLLLLL>LLLLLL\nLLLLLLLLL..vLLLLL.LLLLLL\nLLLLLLLLLLLLLL.+s.LLLLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 1,
+          "y": 9
+        },
+        {
+          "kind": "lab",
+          "x": 4,
+          "y": 19
+        },
+        {
+          "kind": "lab",
+          "x": 6,
+          "y": 9
+        },
+        {
+          "kind": "lab",
+          "x": 6,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 8,
+          "y": 4
+        },
+        {
+          "kind": "lab",
+          "x": 9,
+          "y": 23
+        },
+        {
+          "kind": "lab",
+          "x": 12,
+          "y": 18
+        },
+        {
+          "kind": "lab",
+          "x": 13,
+          "y": 6
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 1
+        },
+        {
+          "kind": "lab",
+          "x": 18,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 18,
+          "y": 20
+        },
+        {
+          "kind": "lab",
+          "x": 19,
+          "y": 1
+        },
+        {
+          "kind": "lab",
+          "x": 23,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 23,
+          "y": 19
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 11,
+          "y": 11
+        },
+        {
+          "kind": "vatbrain",
+          "x": 18,
+          "y": 7
+        },
+        {
+          "kind": "long_inserter",
+          "x": 2,
+          "y": 8,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 4,
+          "y": 7,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 4,
+          "y": 8
+        },
+        {
+          "kind": "inserter",
+          "x": 4,
+          "y": 14,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 4,
+          "y": 15
+        },
+        {
+          "kind": "long_inserter",
+          "x": 4,
+          "y": 17,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 5,
+          "y": 15,
+          "direction": "E"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 5,
+          "y": 16,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 6,
+          "y": 8,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 11,
+          "y": 18,
+          "direction": "E"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 11,
+          "y": 19,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 11,
+          "y": 21
+        },
+        {
+          "kind": "inserter",
+          "x": 11,
+          "y": 22,
+          "direction": "S"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 12,
+          "y": 9,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 13,
+          "y": 4,
+          "direction": "S"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 16,
+          "y": 23,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 17,
+          "y": 21,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 20,
+          "y": 19,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 21,
+          "y": 19
+        },
+        {
+          "kind": "inserter",
+          "x": 22,
+          "y": 19,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 23,
+          "y": 0,
+          "direction": "S"
+        },
+        {
+          "kind": "pole",
+          "x": 18,
+          "y": 6
+        },
+        {
+          "kind": "pole",
+          "x": 3,
+          "y": 8
+        },
+        {
+          "kind": "pole",
+          "x": 7,
+          "y": 0
+        },
+        {
+          "kind": "pole",
+          "x": 4,
+          "y": 16
+        },
+        {
+          "kind": "pole",
+          "x": 15,
+          "y": 23
+        }
+      ],
+      "blueprint": "0eNqVlttygyAQht+Fa83AAp5epdPpaMO0TA2manqYjO9e08ZDGpDlKonh/9xd/mU5k6o+qWOrTU+KM9G9OpBi9SwiH6rtdGNIIRPIRZ7LTFCgIouIMr3utepI8XD++/H9ZE6HSrWkYBEx5UGNrLqsRsqx6ca1F8yZfJGC72REvsdlbCeHIbqTw7Y8ucrBIefb8szzdoGUJ3a53JYzetU75IlHzqbkpV2fevRi0lO7PvPo5VWf2eW5Rz7tHbfLGd3WA/VUnzEkAMAB8JgPmCcDj/tA+jIQSIDL/mxx4EfZx1VbauPuQVcaCQYyu+nyxYpJMZi5psxhSrZyZWNe4tfS7NU+1qZTbT8uuCeuXBqRvW7V89+/wkZfTFud6rcN7JRu+h+b2U6xxcutej+pbkTGz6/jpxvs6CpgoRH+bog/RAgPkTkOHuCBezQD76pJbXiBLYFcB3rDZWADy8C4bxrYay5IAvGJy7r26FNsWebJwZDk0J5bXpCjvJfjvbdMPdfIp8Fl+B0AXttxFlqF6ejJMe7gEIqfzm2Bij60J+f5DBzFRzflpcmXHfS7j0ssebkSoGzHE7zt4MbRNhi6+wCcUdrzz9DkyREUtWNL1xn1pWrdx8fmcyzBsamVZduy7duqoEE4vj3mBAuipavEbTQIognPvUzwsMrJdScNj8PwA2nlUNU="
+    },
+    {
+      "effects_per_lab": 5.0,
+      "vatbrains_per_lab": 0.25,
+      "vatbrains_per_lab_finite": 0.3241,
+      "tiles_per_lab_finite": 56.69,
+      "overlap": 20.0,
+      "tiles_per_lab": 48.0,
+      "tiles_per_lab_with_roboports": 48.14,
+      "cartridges_per_lab_per_s": 0.0125,
+      "cartridges_per_lab_per_s_finite": 0.016204,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 16,
+        "h": 24,
+        "area": 384,
+        "labs": 8,
+        "vatbrains": 2
+      },
+      "counts": {
+        "lab": 8,
+        "vatbrain": 2,
+        "chest": 2,
+        "pole": 2,
+        "inserter": 6,
+        "long_inserter": 4
+      },
+      "roboports_amortized_per_cell": 0.1103,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 12.25,
+        "chest": 0.25,
+        "pole": 0.25,
+        "inserters": 1.25,
+        "empty": 9.0
+      },
+      "render": "VVVVVVV..LLLLL..\nVVVVVVV.nLLLLL..\nVVVVVVV..LLLLL..\nVVVVVVV<cLLLLL..\nVVVVVVV..LLLLL..\nVVVVVVV.........\nVVVVVVV.....+n..\nLL..VVVVVVV..LLL\nLL..VVVVVVV..LLL\nLL..VVVVVVV..LLL\nLL..VVVVVVV..LLL\nLL..VVVVVVV..LLL\nLLL.VVVVVVV<c>LL\nLLL.VVVVVVV.vnLL\nLLL.LLLLLLLLLLLL\nLLL>LLLLLLLLLLLL\nLLL.LLLLLLLLLLLL\n....LLLLLLLLLLs.\n+...LLLLLLLLLL..\nLLLL.LLLLLLLLLLL\nLLLL<LLLLLLLLLLL\nLLLL.LLLLLLLLLLL\nLLLL.LLLLLLLLLLL\nLLLL.LLLLLLLLLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 4,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 5,
+          "y": 19
+        },
+        {
+          "kind": "lab",
+          "x": 9,
+          "y": 0
+        },
+        {
+          "kind": "lab",
+          "x": 9,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 10,
+          "y": 19
+        },
+        {
+          "kind": "lab",
+          "x": 13,
+          "y": 7
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 12
+        },
+        {
+          "kind": "lab",
+          "x": 15,
+          "y": 19
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 4,
+          "y": 7
+        },
+        {
+          "kind": "inserter",
+          "x": 3,
+          "y": 15,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 4,
+          "y": 20,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 7,
+          "y": 3,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 8,
+          "y": 1,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 8,
+          "y": 3
+        },
+        {
+          "kind": "inserter",
+          "x": 11,
+          "y": 12,
+          "direction": "W"
+        },
+        {
+          "kind": "chest",
+          "x": 12,
+          "y": 12
+        },
+        {
+          "kind": "inserter",
+          "x": 12,
+          "y": 13,
+          "direction": "S"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 13,
+          "y": 6,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 13,
+          "y": 12,
+          "direction": "E"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 13,
+          "y": 13,
+          "direction": "N"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 14,
+          "y": 17,
+          "direction": "S"
+        },
+        {
+          "kind": "pole",
+          "x": 0,
+          "y": 18
+        },
+        {
+          "kind": "pole",
+          "x": 12,
+          "y": 6
+        }
+      ],
+      "blueprint": "0eNqdle1ugyAUhu+F37oAoqK3siyLticrmUXrR9fGeO+ja9GmQqH75Qe8T17fc46MqKwGaFohe5SPSPSwR/nduwAdoe1ELVEeJzRjWRZzhilmPEAge9EL6FD+Pl4fzp9y2JfQopwESBZ7UKyqKBWlqTu194IZ0QnlyVscoLPapm6mKVjJ6XN5epNTYpZHz+WEaL1ZzjzlNvexQ08d9hOHPr7pM7M8dcjn8JlZzx16V/rZrD8WfVi2hZBrSnSDRGYGwT4Q7YRgC2Vpw3KovkMhO2h7tWK1c8l2CtBWtLC5LhNqAlNfMNNh4UcwM3EjX256l58be9fRtfwKd4XcwvYJnes4HuncRF/6vYXDAJ1ChpudutrBtrInvt+/DCH1SiD19zjPJ7H8Hwj3djmjVnXCJnD2Yp2I7tvEp1AUe/uOrOka54GS/xpfB2N0Tl/l67m7/K3cwdNl7iScoBJ92NQ/qkWauoI1HWs4txxf7CXc3CV/58nHNP0C15twPQ=="
+    },
+    {
+      "effects_per_lab": 6.75,
+      "vatbrains_per_lab": 0.3333,
+      "vatbrains_per_lab_finite": 0.4537,
+      "tiles_per_lab_finite": 57.79,
+      "overlap": 20.25,
+      "tiles_per_lab": 48.0,
+      "tiles_per_lab_with_roboports": 48.14,
+      "cartridges_per_lab_per_s": 0.016667,
+      "cartridges_per_lab_per_s_finite": 0.022685,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 24,
+        "h": 24,
+        "area": 576,
+        "labs": 12,
+        "vatbrains": 4
+      },
+      "counts": {
+        "lab": 12,
+        "vatbrain": 4,
+        "chest": 5,
+        "pole": 4,
+        "inserter": 10,
+        "long_inserter": 6
+      },
+      "roboports_amortized_per_cell": 0.1655,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 16.33,
+        "chest": 0.42,
+        "pole": 0.33,
+        "inserters": 1.33,
+        "empty": 4.58
+      },
+      "render": "VVVVVVVLLLLLLLLLLVVVVVVV\nVVVVVVVLLLLLLLLLLVVVVVVV\nVVVVVVVLLLLL<c+e.VVVVVVV\nVVVVVVVLLLLL.n...VVVVVVV\nVVVVVVV+.........VVVVVVV\nVVVVVVV.w.c>LLLLLVVVVVVV\nVVVVVVVLLLLLLLLLLVVVVVVV\nLLLL...LLLLLLLLLL.LLLLLL\nLLLL...LLLLLLLLLL>LLLLLL\nLLLL...LLLLLLLLLL.LLLLLL\nLLLL.w.LLLLL.LLLLLLLLLLL\nLLLL......^..LLLLLLLLLLL\nLLLL..+LLLLL+LLLLLLLLLLL\nLLLL...LLLLL.LLLLLLLLLLL\nLLLL.w.LLLLL>LLLLLLLLLLL\nLLLL.c>LLLLL.vc.ecLLLLLL\nLLLL.v.LLLLLLLLLLvLLLLLL\nVVVVVVVv....LLLLLVVVVVVV\nVVVVVVVLLLLLLLLLLVVVVVVV\nVVVVVVVLLLLLLLLLLVVVVVVV\nVVVVVVVLLLLLLLLLLVVVVVVV\nVVVVVVVLLLLLLLLLLVVVVVVV\nVVVVVVVLLLLLLLLLLVVVVVVV\nVVVVVVVLLLLLLLLLLVVVVVVV",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 7,
+          "y": 6
+        },
+        {
+          "kind": "lab",
+          "x": 7,
+          "y": 12
+        },
+        {
+          "kind": "lab",
+          "x": 7,
+          "y": 18
+        },
+        {
+          "kind": "lab",
+          "x": 7,
+          "y": 23
+        },
+        {
+          "kind": "lab",
+          "x": 12,
+          "y": 5
+        },
+        {
+          "kind": "lab",
+          "x": 12,
+          "y": 16
+        },
+        {
+          "kind": "lab",
+          "x": 12,
+          "y": 21
+        },
+        {
+          "kind": "lab",
+          "x": 13,
+          "y": 10
+        },
+        {
+          "kind": "lab",
+          "x": 18,
+          "y": 7
+        },
+        {
+          "kind": "lab",
+          "x": 18,
+          "y": 12
+        },
+        {
+          "kind": "lab",
+          "x": 23,
+          "y": 7
+        },
+        {
+          "kind": "lab",
+          "x": 23,
+          "y": 12
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 17
+        },
+        {
+          "kind": "vatbrain",
+          "x": 17,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 17,
+          "y": 17
+        },
+        {
+          "kind": "long_inserter",
+          "x": 5,
+          "y": 10,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 5,
+          "y": 14,
+          "direction": "W"
+        },
+        {
+          "kind": "chest",
+          "x": 5,
+          "y": 15
+        },
+        {
+          "kind": "inserter",
+          "x": 5,
+          "y": 16,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 6,
+          "y": 15,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 7,
+          "y": 17,
+          "direction": "S"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 8,
+          "y": 5,
+          "direction": "W"
+        },
+        {
+          "kind": "chest",
+          "x": 10,
+          "y": 5
+        },
+        {
+          "kind": "inserter",
+          "x": 10,
+          "y": 11,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 11,
+          "y": 5,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 12,
+          "y": 2,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 12,
+          "y": 14,
+          "direction": "E"
+        },
+        {
+          "kind": "chest",
+          "x": 13,
+          "y": 2
+        },
+        {
+          "kind": "long_inserter",
+          "x": 13,
+          "y": 3,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 13,
+          "y": 15,
+          "direction": "S"
+        },
+        {
+          "kind": "chest",
+          "x": 14,
+          "y": 15
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 2,
+          "direction": "E"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 16,
+          "y": 15,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 17,
+          "y": 8,
+          "direction": "E"
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 15
+        },
+        {
+          "kind": "inserter",
+          "x": 17,
+          "y": 16,
+          "direction": "S"
+        },
+        {
+          "kind": "pole",
+          "x": 6,
+          "y": 12
+        },
+        {
+          "kind": "pole",
+          "x": 12,
+          "y": 12
+        },
+        {
+          "kind": "pole",
+          "x": 7,
+          "y": 4
+        },
+        {
+          "kind": "pole",
+          "x": 14,
+          "y": 2
+        }
+      ],
+      "blueprint": "0eNqdlutygjAQhd8lv8EhN26v0ul0QDM1UwyUi9VhePeCyqWSyKa/GJHzedjds6ZFadaIopSqRnGLZC1OKF7cc9BZlJXMFYq5TyIWRTxkHvFY6CChallLUaH4rb1/uH6o5pSKEsXYQSo5iZ6VJWlPKfKqf3bAtOiC4mjHHXRFcbjjXees1ASmxkwvpzA58fRyBpRzvZy/lg+mb/pAL/eBcmyoXQDUE6rXhxt6Pv4+0euj1/qh6Dd9pJdjD6g3NR9vjB7hGwYIUG80MI/fOandtEykWmPog2LoAmY2ENMkYw6hTCU1efGtKEYzi8nM1ad7TNRBHFypKlHW/QMr4lToAeiggyzF/v410+HD/+IZCD/PdSm+G1H1THd/7K8vyIYNQeYZT5vsC+LRf/bo6bgYyvWXDv9wMdGBCRQcjOAAZJha9ix84DmkZYTBW4a9BVnH4tAKTCSMn02GOrAPBmPTy+t7FoDBZEwuqKqhNXedML1ji4hhuvCsOwJ4lpOFlwt5s2sUnLSJu46aLhGUWNSAbewZahuv6c+dgBpGmS3fcu9QeOqCxYkSAPYtyhxslTmwdgnb53SOmhIXkcnaLfKf3mmRZ+LFUjdlIrLCzfE18JhnxRvf3XBsYtjOHVsugPeu+wVJXxyH"
+    },
+    {
+      "effects_per_lab": 7.8571,
+      "vatbrains_per_lab": 0.4286,
+      "vatbrains_per_lab_finite": 0.5741,
+      "tiles_per_lab_finite": 69.8,
+      "overlap": 18.333,
+      "tiles_per_lab": 54.86,
+      "tiles_per_lab_with_roboports": 55.02,
+      "cartridges_per_lab_per_s": 0.021429,
+      "cartridges_per_lab_per_s_finite": 0.028704,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 16,
+        "h": 24,
+        "area": 384,
+        "labs": 7,
+        "vatbrains": 3
+      },
+      "counts": {
+        "lab": 7,
+        "vatbrain": 3,
+        "chest": 3,
+        "pole": 3,
+        "inserter": 7,
+        "long_inserter": 3
+      },
+      "roboports_amortized_per_cell": 0.1103,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 21.0,
+        "chest": 0.43,
+        "pole": 0.43,
+        "inserters": 1.43,
+        "empty": 6.57
+      },
+      "render": "VVVVVVV<c>LLLLL.\nVVVVVVVn........\nVVVVVVV.VVVVVVV.\nVVVVVVVcVVVVVVV.\nVVVVVVV.VVVVVVV.\nVVVVVVVsVVVVVVV.\nVVVVVVV.VVVVVVV.\n.VVVVVVVVVVVVVV.\n.VVVVVVVVVVVVVV.\nLVVVVVVV.+^.LLLL\nLVVVVVVV..c>LLLL\nLVVVVVVV....LLLL\nLVVVVVVV..s.LLLL\nLVVVVVVV....LLLL\nLLL+LLLLLLLLLLLL\nLLL.LLLLLLLLLLLL\nLLL.LLLLLLLLLLLL\nLLL>LLLLLLLLLLLL\nLLL.LLLLLLLLLLLL\nLLLL.LLLLL....^L\nLLLL<LLLLLLLLLLL\nLLLL.LLLLLLLLLLL\nLLLL.LLLLLLLLLLL\nLLLL+LLLLLLLLLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 4,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 5,
+          "y": 19
+        },
+        {
+          "kind": "lab",
+          "x": 9,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 10,
+          "y": 20
+        },
+        {
+          "kind": "lab",
+          "x": 12,
+          "y": 9
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 15,
+          "y": 19
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 1,
+          "y": 7
+        },
+        {
+          "kind": "vatbrain",
+          "x": 8,
+          "y": 2
+        },
+        {
+          "kind": "inserter",
+          "x": 3,
+          "y": 17,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 4,
+          "y": 20,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 7,
+          "y": 0,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 7,
+          "y": 1,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 7,
+          "y": 3
+        },
+        {
+          "kind": "long_inserter",
+          "x": 7,
+          "y": 5,
+          "direction": "S"
+        },
+        {
+          "kind": "chest",
+          "x": 8,
+          "y": 0
+        },
+        {
+          "kind": "inserter",
+          "x": 9,
+          "y": 0,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 10,
+          "y": 9,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 10,
+          "y": 10
+        },
+        {
+          "kind": "long_inserter",
+          "x": 10,
+          "y": 12,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 11,
+          "y": 10,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 14,
+          "y": 19,
+          "direction": "N"
+        },
+        {
+          "kind": "pole",
+          "x": 3,
+          "y": 14
+        },
+        {
+          "kind": "pole",
+          "x": 4,
+          "y": 23
+        },
+        {
+          "kind": "pole",
+          "x": 9,
+          "y": 9
+        }
+      ],
+      "blueprint": "0eNqdlNlugzAQRf/Fz1DhYQnmV6qqgmTUWCWGsqSJEP9epwmLUjue9InFvsfjO8vAirLHupGqY9nAZIcHlq3+eeyITSsrxbI4AREJEadRAEGUegxVJzuJLcteh+vH+V31hwIblnGPqfyAmlXmhabUVav3XjADO7EseYk9dtbb9Ms4en/k8Fi+ucmBm+XhYznnjuMjhx6m88Gsjx36aDrfEn/i0Lvs2zj0Lv/SWX/MO79ocqn+UsIbJDQzBIUxGxGYITygUOZ8xhbKUo1FX376UrXYdHrFeqeLQ6PHdrLB7XWZgwkMVPB0UQjuwZGJG1K5UyZp2FVdV+rD3+dqhzsCnd/TUxN9qfoGv3psNdLf7vXTDrbUDk/+GWh8H2hgom/ogaYrf02olJooYUuUubAElXvpnF+woOQIAvrVZ7KtOYE/maWFCJQ8Abm7loFOsxfI/bWMapq/S4cpPGEpO7+uvrXHdVXig3ETWRyOn8LNQ8bSVpA8hROryhrfxvEHi1Sh6Q=="
+    },
+    {
+      "effects_per_lab": 8.3333,
+      "vatbrains_per_lab": 0.5,
+      "vatbrains_per_lab_finite": 0.6531,
+      "tiles_per_lab_finite": 73.5,
+      "overlap": 16.667,
+      "tiles_per_lab": 60.17,
+      "tiles_per_lab_with_roboports": 60.34,
+      "cartridges_per_lab_per_s": 0.025,
+      "cartridges_per_lab_per_s_finite": 0.032653,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 19,
+        "h": 19,
+        "area": 361,
+        "labs": 6,
+        "vatbrains": 3
+      },
+      "counts": {
+        "lab": 6,
+        "vatbrain": 3,
+        "chest": 2,
+        "pole": 4,
+        "inserter": 4,
+        "long_inserter": 5
+      },
+      "roboports_amortized_per_cell": 0.1037,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 24.5,
+        "chest": 0.33,
+        "pole": 0.67,
+        "inserters": 1.5,
+        "empty": 8.17
+      },
+      "render": "VVVVVVVVVVVVVV.^s.+\nVVVVVVVVVVVVVV.c.e.\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nLLLL..+......LLLLLL\nLLLL...nLLLLLLLLLLL\nLLLL....LLLLLLLLLLL\nLLLL.w.cLLLLLLLLLLL\nLLLL...vLLLLLLLLLLL\n+VVVVVVVLLLLL.....+\n.VVVVVVV...^....n..\nLVVVVVVV.LLLLL.LLLL\nLVVVVVVV.LLLLL<LLLL\nLVVVVVVV.LLLLL.LLLL\nLVVVVVVV.LLLLL.LLLL\nLVVVVVVV.LLLLL.LLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 8,
+          "y": 8
+        },
+        {
+          "kind": "lab",
+          "x": 9,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 13,
+          "y": 7
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 2
+        },
+        {
+          "kind": "lab",
+          "x": 15,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 18,
+          "y": 7
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 1,
+          "y": 12
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 0
+        },
+        {
+          "kind": "long_inserter",
+          "x": 5,
+          "y": 10,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 7,
+          "y": 8,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 7,
+          "y": 10
+        },
+        {
+          "kind": "inserter",
+          "x": 7,
+          "y": 11,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 11,
+          "y": 13,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 14,
+          "y": 15,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 15,
+          "y": 0,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 1
+        },
+        {
+          "kind": "long_inserter",
+          "x": 16,
+          "y": 0,
+          "direction": "S"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 16,
+          "y": 13,
+          "direction": "N"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 17,
+          "y": 1,
+          "direction": "E"
+        },
+        {
+          "kind": "pole",
+          "x": 0,
+          "y": 12
+        },
+        {
+          "kind": "pole",
+          "x": 18,
+          "y": 0
+        },
+        {
+          "kind": "pole",
+          "x": 18,
+          "y": 12
+        },
+        {
+          "kind": "pole",
+          "x": 6,
+          "y": 7
+        }
+      ],
+      "blueprint": "0eNqdlduOgyAURf+FZ50AgrdfmUwm2p5MyVi0iJ02xn8fmlZtK1bskxfYKxvOPtCivGigUkJqlLZIaNij9O6fh46galFKlPKQJixJeMwwxSz2EEgttIAapZ/t9eP8LZt9DgqlxEMy24NhFVluKFVZm7kXTItOZhh/cA+dry9d5030dEFPen1o1wcLen7TJ3Y5W5CHNzmzy/mCPFpwH77WU/zafTTIj5n2c5UJOYUEN0ZgZ8QuDNavg9shiQtkyMKME4LH3Sjlj7/L5Ba2vpA1KG0mTID8Plse2goFm+sws+HJSnxfvPiZHtvoY5AVHBqoDdLf7MxzHjzXE2QMdd4Uvw4WL23y6BHbuMyVO7Zd4LR47gx+SNJyzUJncB8G7GQ4cq/WQCYz1YpX5mo4VLBT0ZJ38W61o2u7bjzUnvGE2vhj20k4QSG0X5V/ZrursoApfbgv6Mx9QVfhSHy31zZc8B5u1h5bxetLFV1oX133D5nyd+c="
+    },
+    {
+      "effects_per_lab": 9.2,
+      "vatbrains_per_lab": 0.6,
+      "vatbrains_per_lab_finite": 0.7875,
+      "tiles_per_lab_finite": 83.44,
+      "overlap": 15.333,
+      "tiles_per_lab": 64.8,
+      "tiles_per_lab_with_roboports": 64.99,
+      "cartridges_per_lab_per_s": 0.03,
+      "cartridges_per_lab_per_s_finite": 0.039375,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 18,
+        "h": 18,
+        "area": 324,
+        "labs": 5,
+        "vatbrains": 3
+      },
+      "counts": {
+        "lab": 5,
+        "vatbrain": 3,
+        "chest": 3,
+        "pole": 3,
+        "inserter": 5,
+        "long_inserter": 3
+      },
+      "roboports_amortized_per_cell": 0.0931,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 29.4,
+        "chest": 0.6,
+        "pole": 0.6,
+        "inserters": 1.6,
+        "empty": 7.6
+      },
+      "render": "LLLL.VVVVVVVLLLLLL\nLLLL.VVVVVVVLLLLLL\nLLLL.VVVVVVVLLLLLL\nLLLLVVVVVVV.LLLLLL\nc+e^VVVVVVV.LLLLL<\nLLLLVVVVVVV.LLLLLL\nLLLLVVVVVVV.LLLLLL\nLLLLVVVVVVV.LLLLLL\nLLLLVVVVVVV.LLLLLL\nLLLLVVVVVVVLLLLL>L\nVVVVV......LLLLLVV\nVVVVV......LLLLLVV\nVVVVV.+....LLLLLVV\nVVVVV......LLLLLVV\nVVVVVVVVVVVV^...VV\nVVVVVVVVVVVVcwecVV\nVVVVVVVVVVVV+..vVV\nLLLL.VVVVVVVLLLLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 11,
+          "y": 9
+        },
+        {
+          "kind": "lab",
+          "x": 12,
+          "y": 4
+        },
+        {
+          "kind": "lab",
+          "x": 12,
+          "y": 17
+        },
+        {
+          "kind": "lab",
+          "x": 17,
+          "y": 5
+        },
+        {
+          "kind": "lab",
+          "x": 17,
+          "y": 17
+        },
+        {
+          "kind": "vatbrain",
+          "x": 4,
+          "y": 3
+        },
+        {
+          "kind": "vatbrain",
+          "x": 5,
+          "y": 14
+        },
+        {
+          "kind": "vatbrain",
+          "x": 16,
+          "y": 10
+        },
+        {
+          "kind": "chest",
+          "x": 0,
+          "y": 4
+        },
+        {
+          "kind": "long_inserter",
+          "x": 2,
+          "y": 4,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 3,
+          "y": 4,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 12,
+          "y": 14,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 12,
+          "y": 15
+        },
+        {
+          "kind": "long_inserter",
+          "x": 13,
+          "y": 15,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 14,
+          "y": 15,
+          "direction": "E"
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 15
+        },
+        {
+          "kind": "inserter",
+          "x": 15,
+          "y": 16,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 9,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 17,
+          "y": 4,
+          "direction": "W"
+        },
+        {
+          "kind": "pole",
+          "x": 6,
+          "y": 12
+        },
+        {
+          "kind": "pole",
+          "x": 1,
+          "y": 4
+        },
+        {
+          "kind": "pole",
+          "x": 12,
+          "y": 16
+        }
+      ],
+      "blueprint": "0eNqV1O1ugjAUBuB7Ob/B0NIC5VaWZQE9mc2wsFKchnDvqxHFSNHyi8/34fS0tIey6rDRUhnIe5AGD5A/3AvgiLqVtYKcJ1QwIXjGIhqxLABURhqJLeQf/fXi/KW6Q4kachKAKg5oraoordLUrX33wvRwso/jDQ/gbE/Ihg9DMMvTN3k25hN3PPaME+HOszd5MeZTd5x7xpc+n9zzx8KEpS6kmivp6xakPkZ2K2RhIJkPMg0ndivirmj87bA1qMPt3h7nVjRSzC2RaOpsrb7DfaF2uAulalFbde7RBy+AndS4vT4l1MVPy7bsqp8XbrzkZi6W+rLkVi/xg2P/zk40X+gtW9nb6Sfmz8Uyl8/X+mzRd89esqIb/F03Uu85u1PJc5mRC8684WSEhd/whTecLq1e17zR6Z9TeMJKmrCp/2xrm7rCOX4r+rLenDs7WcWR1xsCpes0+jhXw+cw/ANr2kI0"
+    },
+    {
+      "effects_per_lab": 10.3333,
+      "vatbrains_per_lab": 0.6667,
+      "vatbrains_per_lab_finite": 0.9074,
+      "tiles_per_lab_finite": 82.41,
+      "overlap": 15.5,
+      "tiles_per_lab": 64.0,
+      "tiles_per_lab_with_roboports": 64.18,
+      "cartridges_per_lab_per_s": 0.033333,
+      "cartridges_per_lab_per_s_finite": 0.04537,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 16,
+        "h": 24,
+        "area": 384,
+        "labs": 6,
+        "vatbrains": 4
+      },
+      "counts": {
+        "lab": 6,
+        "vatbrain": 4,
+        "chest": 4,
+        "pole": 4,
+        "inserter": 5,
+        "long_inserter": 5
+      },
+      "roboports_amortized_per_cell": 0.1103,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 32.67,
+        "chest": 0.67,
+        "pole": 0.67,
+        "inserters": 1.67,
+        "empty": 3.33
+      },
+      "render": "VVVVVVV+.VVVVVVV\nVVVVVVV.nVVVVVVV\nVVVVVVV..VVVVVVV\nVVVVVVV<cVVVVVVV\nVVVVVVV..VVVVVVV\nVVVVVVV.sVVVVVVV\nVVVVVVV..VVVVVVV\nLLLLLLLLL.LLLLLL\nLLLLLLLLL+LLLLLL\nLLLLLLLLL>LLLLLL\nLLLLLLLLLcLLLLLL\nLLLLLLLLLvLLLLLL\nLLL.LLLLLLLLLLLL\nLLLnLLLLLLLLLLLL\nLLL>LLLLLLLLLLLL\nLLLcLLLLLLLLLLLL\nLLLvLLLLLLLLLLLL\nVVVVVV.VVVVVVV+V\nVVVVVV+VVVVVVVnV\nVVVVVV.VVVVVVV.V\nVVVVVV.VVVVVVVcV\nVVVVVV.VVVVVVV.V\nVVVVVV.VVVVVVVsV\nVVVVVV.VVVVVVV.V",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 4,
+          "y": 7
+        },
+        {
+          "kind": "lab",
+          "x": 4,
+          "y": 12
+        },
+        {
+          "kind": "lab",
+          "x": 9,
+          "y": 12
+        },
+        {
+          "kind": "lab",
+          "x": 10,
+          "y": 7
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 12
+        },
+        {
+          "kind": "lab",
+          "x": 15,
+          "y": 7
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 17
+        },
+        {
+          "kind": "vatbrain",
+          "x": 9,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 15,
+          "y": 17
+        },
+        {
+          "kind": "long_inserter",
+          "x": 3,
+          "y": 13,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 3,
+          "y": 14,
+          "direction": "E"
+        },
+        {
+          "kind": "chest",
+          "x": 3,
+          "y": 15
+        },
+        {
+          "kind": "inserter",
+          "x": 3,
+          "y": 16,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 7,
+          "y": 3,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 8,
+          "y": 1,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 8,
+          "y": 3
+        },
+        {
+          "kind": "long_inserter",
+          "x": 8,
+          "y": 5,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 9,
+          "y": 9,
+          "direction": "E"
+        },
+        {
+          "kind": "chest",
+          "x": 9,
+          "y": 10
+        },
+        {
+          "kind": "inserter",
+          "x": 9,
+          "y": 11,
+          "direction": "S"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 14,
+          "y": 18,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 14,
+          "y": 20
+        },
+        {
+          "kind": "long_inserter",
+          "x": 14,
+          "y": 22,
+          "direction": "S"
+        },
+        {
+          "kind": "pole",
+          "x": 6,
+          "y": 18
+        },
+        {
+          "kind": "pole",
+          "x": 9,
+          "y": 8
+        },
+        {
+          "kind": "pole",
+          "x": 7,
+          "y": 0
+        },
+        {
+          "kind": "pole",
+          "x": 14,
+          "y": 17
+        }
+      ],
+      "blueprint": "0eNqdld2OgjAQhd9lrsHQsYXCq2w2G9BmbRYL8uNqCO++EEVYBdp6RYCer4czM6WBJK1FXkhVQdSArMQRoskzB86iKGWmIGI+hjQMGaceepQ7IFQlKylKiD6a2831S9XHRBQQEQdUfBQdK42TjpJnZbe2xzRwgcjfMAeuEIUb1rbOixrN1ITOy7frckI0eqrR47p7ppHr7PsafbC+ffCQn+PKTYpYqlfI9s7YzjO4CYN4dwh685TQiILrVohnROEaL2TSkZn6dg+x2ou9K1UpiqpbsJgQ6X05sJeF2N1e8zn82LJJnf6YcOkzl+AceGzmQpxqUXZQd3foritotpABtTbpP5v05rjMlBtMav0PS+ewvmXJhh4gRhULzIPlmhblbxplRumGpumGk4NB31nomQcwkMnCdCGx9UiIybcjWibbT9WNz02aAC2m64FeOmKQvmsW0SiMccyUuIhUVm6e/XaG8ywVK39JvmDXt8INhVuiBVa04SBYipJb0caqBz3vs23/APgx27E="
+    },
+    {
+      "effects_per_lab": 12.0,
+      "vatbrains_per_lab": 0.8,
+      "vatbrains_per_lab_finite": 1.1102,
+      "tiles_per_lab_finite": 95.4,
+      "overlap": 15.0,
+      "tiles_per_lab": 72.2,
+      "tiles_per_lab_with_roboports": 72.41,
+      "cartridges_per_lab_per_s": 0.04,
+      "cartridges_per_lab_per_s_finite": 0.05551,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 19,
+        "h": 19,
+        "area": 361,
+        "labs": 5,
+        "vatbrains": 4
+      },
+      "counts": {
+        "lab": 5,
+        "vatbrain": 4,
+        "chest": 3,
+        "pole": 4,
+        "inserter": 4,
+        "long_inserter": 5
+      },
+      "roboports_amortized_per_cell": 0.1037,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 39.2,
+        "chest": 0.6,
+        "pole": 0.8,
+        "inserters": 1.8,
+        "empty": 4.8
+      },
+      "render": "LLLL..+.LLLLLLLLLLL\nLLLL.w.cLLLLLLLLLLL\nLLLL....LLLLLLLLLLL\nLLLL....LLLLLLLLLLL\nVVVVVVVVVVVV<c.e+VV\nVVVVVVVVVVVVnv...VV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVVLLLLLVV\nVVVVVVVVVVVV+w.c>VV\nVVVVVVVVVVVV..nv.VV\nLLLL..+.LLLLLLLLLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 8,
+          "y": 18
+        },
+        {
+          "kind": "lab",
+          "x": 12,
+          "y": 6
+        },
+        {
+          "kind": "lab",
+          "x": 12,
+          "y": 11
+        },
+        {
+          "kind": "lab",
+          "x": 13,
+          "y": 18
+        },
+        {
+          "kind": "lab",
+          "x": 18,
+          "y": 18
+        },
+        {
+          "kind": "vatbrain",
+          "x": 5,
+          "y": 4
+        },
+        {
+          "kind": "vatbrain",
+          "x": 5,
+          "y": 11
+        },
+        {
+          "kind": "vatbrain",
+          "x": 17,
+          "y": 4
+        },
+        {
+          "kind": "vatbrain",
+          "x": 17,
+          "y": 11
+        },
+        {
+          "kind": "long_inserter",
+          "x": 5,
+          "y": 1,
+          "direction": "W"
+        },
+        {
+          "kind": "chest",
+          "x": 7,
+          "y": 1
+        },
+        {
+          "kind": "inserter",
+          "x": 12,
+          "y": 4,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 12,
+          "y": 5,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 13,
+          "y": 4
+        },
+        {
+          "kind": "inserter",
+          "x": 13,
+          "y": 5,
+          "direction": "S"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 13,
+          "y": 16,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 14,
+          "y": 17,
+          "direction": "N"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 4,
+          "direction": "E"
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 16
+        },
+        {
+          "kind": "inserter",
+          "x": 15,
+          "y": 17,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 16,
+          "direction": "E"
+        },
+        {
+          "kind": "pole",
+          "x": 6,
+          "y": 0
+        },
+        {
+          "kind": "pole",
+          "x": 6,
+          "y": 18
+        },
+        {
+          "kind": "pole",
+          "x": 16,
+          "y": 4
+        },
+        {
+          "kind": "pole",
+          "x": 12,
+          "y": 16
+        }
+      ],
+      "blueprint": "0eNqd1e1ugyAUBuB74bcuguDXrSzLovVkJbPoELs2xnsfTVvtJlTYr37oeXJ4D+iIqmaATnKhUDEiruCAiof/AnQE2fNWoIIlJKd5zjIakYhmAQKhuOLQo+J1vP44v4vhUIFEBQ6QKA+graastNK1vb73wozopC9HLyxAZ1QQ/WWaglU92aint/rMXB47luPYXE836tlG++x5PdlafjLXH0sVVrLkYq1kNyQ1G6mPcUnEhGQuyLwcSye5F2JrBUdLqK34CPelqKEOuehBKn3DSrwPCWsvQDWXsLtepSZ92bESvgboNRnu9vpzDacPsIlaNm81NJ9POsTkJlGnFmPPAGae/eUzE0/dE7icm7lxk8WcI4htPUYmN/GN4M7jxCni1NefnySpU8aZr89sOwQTk597zJA9RmN6BkfOQ2TWFExTJNgZTqzjM66fLEdPwAkarsKu/dYZdG0Da/6u215C8b80bHkpEerFzWu3nDHC/Djya9xv0/QDfsaT1w=="
+    },
+    {
+      "effects_per_lab": 12.8571,
+      "vatbrains_per_lab": 1.2857,
+      "vatbrains_per_lab_finite": 1.6871,
+      "tiles_per_lab_finite": 144.0,
+      "overlap": 10.0,
+      "tiles_per_lab": 114.0,
+      "tiles_per_lab_with_roboports": 114.33,
+      "cartridges_per_lab_per_s": 0.064286,
+      "cartridges_per_lab_per_s_finite": 0.084354,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 19,
+        "h": 42,
+        "area": 798,
+        "labs": 7,
+        "vatbrains": 9
+      },
+      "counts": {
+        "lab": 7,
+        "vatbrain": 9,
+        "chest": 6,
+        "pole": 6,
+        "inserter": 11,
+        "long_inserter": 5
+      },
+      "roboports_amortized_per_cell": 0.2292,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 63.0,
+        "chest": 0.86,
+        "pole": 0.86,
+        "inserters": 2.29,
+        "empty": 22.0
+      },
+      "render": "VVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV+wvc>\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\n.......VVVVVVV....v\n..............LLLLL\n..............LLLLL\n..............LLLLL\n..............LLLLL\n+.....+VVVVVVVLLLLL\n.......VVVVVVV.wvc.\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV.wvc>\nVVVVVVVVVVVVVVLLLLL\n.......VVVVVVVLLLLL\n.......VVVVVVVLLLLL\n.......VVVVVVVLLLLL\n+.....+VVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV.w^c>\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVV.......LLLLL\nVVVVVVV.......LLLLL\nVVVVVVV.......LLLLL\nVVVVVVVVVVVVVV<c+e^\nVVVVVVVVVVVVVV.v..c\nVVVVVVVVVVVVVVLLLLL\n.......VVVVVVVLLLLL\n.......VVVVVVVLLLLL\n.......VVVVVVVLLLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 2
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 8
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 14
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 20
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 25
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 31
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 38
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 14
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 25
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 32
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 1
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 12
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 19
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 26
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 36
+        },
+        {
+          "kind": "inserter",
+          "x": 14,
+          "y": 36,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 1,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 13,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 19,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 30,
+          "direction": "W"
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 36
+        },
+        {
+          "kind": "inserter",
+          "x": 15,
+          "y": 37,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 1,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 13,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 19,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 30,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 1
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 13
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 19
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 30
+        },
+        {
+          "kind": "long_inserter",
+          "x": 17,
+          "y": 36,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 1,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 7,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 19,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 30,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 36,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 18,
+          "y": 37
+        },
+        {
+          "kind": "pole",
+          "x": 0,
+          "y": 12
+        },
+        {
+          "kind": "pole",
+          "x": 0,
+          "y": 24
+        },
+        {
+          "kind": "pole",
+          "x": 6,
+          "y": 12
+        },
+        {
+          "kind": "pole",
+          "x": 6,
+          "y": 24
+        },
+        {
+          "kind": "pole",
+          "x": 16,
+          "y": 36
+        },
+        {
+          "kind": "pole",
+          "x": 14,
+          "y": 1
+        }
+      ],
+      "blueprint": "0eNqd121vgjAQB/Dv0tdg+gzlqyzLArPZmmFxgHuI8bsPsyhm9Nwdr4zW/8+zuav1yJr24Pd9iCOrjiyMfseqm9cy9uH7IXSRVcZKp50zpeaS6zJjPo5hDH5g1cPx98n3UzzsGt+zSmQs1js/WW3dTMq+G6b3npkj+5qW7cZk7JtVemNOp2wRl8i44Om8wuZtOq+ReSnTeYPNF+m8ReaVSucL7PYD+1de8x/1mDd9HeJSUZci0oajGALYCMEpiiwBRZC+jwEUiVHOLXmvtYUiKQIqRpMYqFGFoTEOYCyJURAz921zaN/yEAffj9PKktIX6jzBGduG3j//rusUPDd028WX/LWOW7+955vL/qN4t5pXGF/y1b5D+WKtrzjKnyen9+8HP0xo/vw6Pd6jgbNZKnSTXKnib5U8BWs0bKHuSLqG7ioUbOmwQ8EFGV42QpmCS0IjFDebnLLcGgv4sVJ8DQYcY0qswBR0lZHU2SzAo1HI1Afg56mE2j4NazKMmlNl6AU7XMWWLC/7Pi0XdNliJkpRJqq8PQ9T2DxS0X/5Noz5vvucwH3X+qV3vaMAlwvNV3ESuDlpQeLsf9XJVRxYnSJx88EJ/QXRNE/fnpaPp9MPTgh1Pw=="
+    },
+    {
+      "effects_per_lab": 14.0,
+      "vatbrains_per_lab": 1.4286,
+      "vatbrains_per_lab_finite": 2.1361,
+      "tiles_per_lab_finite": 170.9,
+      "overlap": 9.8,
+      "tiles_per_lab": 114.0,
+      "tiles_per_lab_with_roboports": 114.33,
+      "cartridges_per_lab_per_s": 0.071429,
+      "cartridges_per_lab_per_s_finite": 0.106803,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 19,
+        "h": 42,
+        "area": 798,
+        "labs": 7,
+        "vatbrains": 10
+      },
+      "counts": {
+        "lab": 7,
+        "vatbrain": 10,
+        "chest": 6,
+        "pole": 5,
+        "inserter": 12,
+        "long_inserter": 5
+      },
+      "roboports_amortized_per_cell": 0.2292,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 70.0,
+        "chest": 0.86,
+        "pole": 0.71,
+        "inserters": 2.43,
+        "empty": 15.0
+      },
+      "render": "VVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV+wvc>\nVVVVVVVVVVVVVVLLLLL\n+......VVVVVVVLLLLL\n.......VVVVVVVLLLLL\n.......VVVVVVVLLLLL\n.......VVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVV.....+.LLLLL\nVVVVVVV.......LLLLL\nVVVVVVV.......LLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV.w^c>\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV<c.e^\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\n.......VVVVVVVLLLLL\n.......VVVVVVVLLLLL\n.......VVVVVVVLLLLL\nVVVVVVVVVVVVVV+...^\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV<c.e^\nVVVVVVVVVVVVVV.v..c\nVVVVVVV.....+.LLLLL\nVVVVVVV.......LLLLL\nVVVVVVV.......LLLLL\nVVVVVVV.......LLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV<c.ev",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 0
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 6
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 11
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 17
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 23
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 29
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 36
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 11
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 18
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 28
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 35
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 5
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 15
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 22
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 29
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 40
+        },
+        {
+          "kind": "inserter",
+          "x": 14,
+          "y": 22,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 14,
+          "y": 34,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 14,
+          "y": 41,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 5,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 16,
+          "direction": "W"
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 22
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 34
+        },
+        {
+          "kind": "inserter",
+          "x": 15,
+          "y": 35,
+          "direction": "S"
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 41
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 5,
+          "direction": "S"
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 16,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 5
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 16
+        },
+        {
+          "kind": "long_inserter",
+          "x": 17,
+          "y": 22,
+          "direction": "E"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 17,
+          "y": 34,
+          "direction": "E"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 17,
+          "y": 41,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 5,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 16,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 22,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 28,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 34,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 18,
+          "y": 35
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 41,
+          "direction": "S"
+        },
+        {
+          "kind": "pole",
+          "x": 12,
+          "y": 12
+        },
+        {
+          "kind": "pole",
+          "x": 12,
+          "y": 36
+        },
+        {
+          "kind": "pole",
+          "x": 14,
+          "y": 28
+        },
+        {
+          "kind": "pole",
+          "x": 14,
+          "y": 5
+        },
+        {
+          "kind": "pole",
+          "x": 0,
+          "y": 7
+        }
+      ],
+      "blueprint": "0eNqd1t1uqzAMAOB3yTVMJHEg8CrT0RGs0RaNhg7oflT13UfPTlek2FXMVdWm/uIkjuEkuv7oDqMPs2hOws9uL5rVb5l4d+PkhyAaU6oa6tpYKFQBNhMuzH72bhLN4+nny9ffcNx3bhSNzERo926x+rZblMMwLf+9MCfxuQyXDyYTX6JRD+Z8zqJwlRhu8XCdGC41Hg+p8TUeb1JXb/D4MjFeSzy+So0n9s/+xr+3c96NrQ+xoq8IbtQcQwKOyIKjKGI7pGSth1IUSyG2VuoURRb3C1wCS5EUY1gMVa6yZDGauPSyYjFAFJ68VW937F9zHyY3zstITMF1YZeMMrHzo3v6GQcMrtmwhhRYFWwYZBK8asNDeM5f2rBzu3u++e+bJF5t5S8dKMG/3ZXRvR3dtKD508vyeYdW1CMFNmCa6EvKJJ/YLxVtaYHB5YYsgehYqkrOsqTOHU3Sst34wC0G14zVV6uUsXeAYoP1L00MY1+kimwtUmETqK0TxC0Gn0BvnSBuNfgEkFwUlio2HDZsOK42XC7ZcnycWB3rig/bJNiy4bg+UJhz8+y6pWGvzwU7y7jIsMYDt2sY3Kfr/Zwfho8l08PQO0RX13ogngmgtnmaaBOgeR6sDx/zYJtHnYthcdcXreqi/TmfvwHFMI7R"
+    },
+    {
+      "effects_per_lab": 16.0,
+      "vatbrains_per_lab": 1.7143,
+      "vatbrains_per_lab_finite": 2.2857,
+      "tiles_per_lab_finite": 147.0,
+      "overlap": 9.333,
+      "tiles_per_lab": 114.0,
+      "tiles_per_lab_with_roboports": 114.33,
+      "cartridges_per_lab_per_s": 0.085714,
+      "cartridges_per_lab_per_s_finite": 0.114286,
+      "science_per_lab_per_s": 1.349,
+      "cell": {
+        "w": 19,
+        "h": 42,
+        "area": 798,
+        "labs": 7,
+        "vatbrains": 12
+      },
+      "counts": {
+        "lab": 7,
+        "vatbrain": 12,
+        "chest": 7,
+        "pole": 6,
+        "inserter": 13,
+        "long_inserter": 6
+      },
+      "roboports_amortized_per_cell": 0.2292,
+      "tiles_per_lab_breakdown": {
+        "lab": 25.0,
+        "vatbrain": 84.0,
+        "chest": 1.0,
+        "pole": 0.86,
+        "inserters": 2.71,
+        "empty": 0.43
+      },
+      "render": "VVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV<c+e^\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV<c+e^\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV<c+e^\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV+w^c>\nVVVVVVVVVVVVVV..cv+\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV+w^c>\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVV.w^c>\nVVVVVVVVVVVVVVLLLLL\nVVVVVVVVVVVVVVLLLLL",
+      "entities": [
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 4
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 10
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 16
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 23
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 28
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 34
+        },
+        {
+          "kind": "lab",
+          "x": 14,
+          "y": 40
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 7
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 14
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 21
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 28
+        },
+        {
+          "kind": "vatbrain",
+          "x": 0,
+          "y": 35
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 0
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 7
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 14
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 21
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 28
+        },
+        {
+          "kind": "vatbrain",
+          "x": 7,
+          "y": 35
+        },
+        {
+          "kind": "inserter",
+          "x": 14,
+          "y": 3,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 14,
+          "y": 9,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 14,
+          "y": 15,
+          "direction": "W"
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 3
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 9
+        },
+        {
+          "kind": "chest",
+          "x": 15,
+          "y": 15
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 21,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 33,
+          "direction": "W"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 15,
+          "y": 39,
+          "direction": "W"
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 21,
+          "direction": "N"
+        },
+        {
+          "kind": "chest",
+          "x": 16,
+          "y": 22
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 33,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 16,
+          "y": 39,
+          "direction": "N"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 17,
+          "y": 3,
+          "direction": "E"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 17,
+          "y": 9,
+          "direction": "E"
+        },
+        {
+          "kind": "long_inserter",
+          "x": 17,
+          "y": 15,
+          "direction": "E"
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 21
+        },
+        {
+          "kind": "inserter",
+          "x": 17,
+          "y": 22,
+          "direction": "S"
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 33
+        },
+        {
+          "kind": "chest",
+          "x": 17,
+          "y": 39
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 3,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 9,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 15,
+          "direction": "N"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 21,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 33,
+          "direction": "E"
+        },
+        {
+          "kind": "inserter",
+          "x": 18,
+          "y": 39,
+          "direction": "E"
+        },
+        {
+          "kind": "pole",
+          "x": 16,
+          "y": 3
+        },
+        {
+          "kind": "pole",
+          "x": 16,
+          "y": 9
+        },
+        {
+          "kind": "pole",
+          "x": 16,
+          "y": 15
+        },
+        {
+          "kind": "pole",
+          "x": 18,
+          "y": 22
+        },
+        {
+          "kind": "pole",
+          "x": 14,
+          "y": 33
+        },
+        {
+          "kind": "pole",
+          "x": 14,
+          "y": 21
+        }
+      ],
+      "blueprint": "0eNqd1uFumzAQB/B38WeYsH3GNq8yTRM01opGTAakaxXl3UcVtWHCl975U9TS+9W6+/vIRXTDOZymPi6iuYh+CUfRbH5XiJcwzf0YRWNq5cF746BSFbhChLj0Sx9m0Xy/3H54+xnPxy5MopGFiO0xrNbQdqtyGuf1b9+Zi3hdH9ffTCHeRLN+Xq/FrlwRy6VK12tqvUvXA7FemXS9IdbrKl1fU+uR/lliPSD9c5/1L+1SdlPbx72iPw6RNjzHkEgjZMVSLKJIjqIAURSrKxJRNEtBAiqBorx39dGIpGEp6JBqHoNNybIYdEyO1xpsTp7HIINS9wB35+F32cc5TMv6ZE/BZliFOPRTeLo9hpQr2a4nuYrtSkOC77mfwp9zmFe0fHpePxO0eZxbBRmWRyyTYUlk76vN4h7jr/K5jYdweNTED1FJUhNtrq9pqXLZPi1dnpyuGm2MS73wK8YUP2ns24Nkn3Lf3uQpFR/2JFhz52axZSNVyodc39N8k+vvl0/6H9SMfNht9FKYJY/RbqP23zGrFOwyTqmRJal9DoZsSaC/xhyWrFRwQbJd0oUAxXb3SUrCmg3vN1gyogD8FtNuLxi+TLu3cL9WMbyGoV/K0/h3zdlpHMKjrYakzOZxWGhdHoe93cHzPPfFe8ZUPA++uPFG5nm3Pffjev0HAYcqlA=="
+    }
+  ]
+}

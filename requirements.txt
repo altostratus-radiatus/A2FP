@@ -1,0 +1,6 @@
+# PyAnodons factory LP optimizer — runtime dependencies.
+# Python 3.10+ recommended.
+
+ortools>=9.7      # GLOP (LP) and CP-SAT solvers — core dependency
+numpy>=1.24       # used by the LP-matrix analysis / diagnostic scripts
+matplotlib>=3.7   # planner Pareto plots and finite-build exports

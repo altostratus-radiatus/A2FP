@@ -1,0 +1,5491 @@
+{
+  "arqad-upgrade": {
+    "affected_entities": [
+      "arqad-hive-mk01",
+      "arqad-hive-mk02",
+      "arqad-hive-mk03",
+      "arqad-hive-mk04"
+    ],
+    "module_category": "arqad",
+    "sub_techs": {
+      "air-conditioner": {
+        "effects": [
+          {
+            "new": "arqad-egg-1-cold",
+            "old": "arqad-egg-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arqad-egg-2-cold",
+            "old": "arqad-egg-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arqad-egg-3-cold",
+            "old": "arqad-egg-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arqad-egg-4-cold",
+            "old": "arqad-egg-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arqad-egg-5-cold",
+            "old": "arqad-egg-5",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "wax-buffed",
+            "old": "wax",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "wax-to-lube-buffed",
+            "old": "wax-to-lube",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "honey-comb-buffed",
+            "old": "honey-comb",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "cags": {
+        "effects": [
+          {
+            "productivity": 0.05,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "cags",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "arqad-hive-mk01-with-cags",
+            "old": "arqad-hive-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arqad-hive-mk02-with-cags",
+            "old": "arqad-hive-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arqad-hive-mk03-with-cags",
+            "old": "arqad-hive-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arqad-hive-mk04-with-cags",
+            "old": "arqad-hive-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "drone": {
+        "effects": [
+          {
+            "recipe": "ez-queen",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "arthurian-upgrade": {
+    "affected_entities": [
+      "arthurian-pen-mk01",
+      "arthurian-pen-mk02",
+      "arthurian-pen-mk03",
+      "arthurian-pen-mk04"
+    ],
+    "module_category": "arthurian",
+    "sub_techs": {
+      "abacus": {
+        "effects": [
+          {
+            "productivity": 0.25,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "abacus",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "arthurian-maturing-1-abacus",
+            "old": "arthurian-maturing-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arthurian-maturing-2-abacus",
+            "old": "arthurian-maturing-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arthurian-maturing-3-abacus",
+            "old": "arthurian-maturing-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arthurian-maturing-4-abacus",
+            "old": "arthurian-maturing-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "cannibalism": {
+        "effects": [
+          {
+            "recipe": "arthurian-cannibalism",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "heated-stone": {
+        "effects": [
+          {
+            "new": "arthurian-egg-1-hot-stones",
+            "old": "arthurian-egg-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arthurian-egg-2-hot-stones",
+            "old": "arthurian-egg-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arthurian-egg-3-hot-stones",
+            "old": "arthurian-egg-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arthurian-egg-4-hot-stones",
+            "old": "arthurian-egg-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "atomizer-upgrade": {
+    "affected_entities": [
+      "atomizer-mk01",
+      "atomizer-mk02",
+      "atomizer-mk03",
+      "atomizer-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "d-core": {
+        "effects": [
+          {
+            "recipe": "dimensional-gastricorg-to-inverse-opal",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "sc-core": {
+        "effects": [
+          {
+            "recipe": "venom-gland-to-dynemicin",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "sub-atomic": {
+        "effects": [
+          {
+            "recipe": "cognition-osteochain-to-kondo-substrate",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "auog-upgrade": {
+    "affected_entities": [
+      "auog-paddock-mk01",
+      "auog-paddock-mk02",
+      "auog-paddock-mk03",
+      "auog-paddock-mk04"
+    ],
+    "module_category": "auog",
+    "sub_techs": {
+      "glowing-mushrooms": {
+        "effects": [
+          {
+            "recipe": "auog-recharge-glowing-mushroom-mk01",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "auog-recharge-glowing-mushroom-mk02",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "auog-recharge-glowing-mushroom-mk03",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "auog-recharge-glowing-mushroom-mk04",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "generator-1-turd",
+            "old": "generator-1",
+            "type": "machine-replacement"
+          }
+        ]
+      },
+      "sawdust": {
+        "effects": [
+          {
+            "new": "auog-food-01-sawdust",
+            "old": "auog-food-01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "auog-food-02-sawdust",
+            "old": "auog-food-02",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "underground-chambers": {
+        "effects": [
+          {
+            "consumption": 3.0,
+            "productivity": 0.35,
+            "type": "module-effects"
+          },
+          {
+            "new": "auog-paddock-mk01-with-dirt",
+            "old": "auog-paddock-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "auog-paddock-mk02-with-dirt",
+            "old": "auog-paddock-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "auog-paddock-mk03-with-dirt",
+            "old": "auog-paddock-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "auog-paddock-mk04-with-dirt",
+            "old": "auog-paddock-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "bhoddos-upgrade": {
+    "affected_entities": [
+      "bhoddos-culture-mk01",
+      "bhoddos-culture-mk02",
+      "bhoddos-culture-mk03",
+      "bhoddos-culture-mk04"
+    ],
+    "module_category": "bhoddos",
+    "sub_techs": {
+      "exoenzymes": {
+        "effects": [
+          {
+            "consumption": 0.3,
+            "type": "module-effects"
+          },
+          {
+            "new": "bhoddos-1-exoenzymes",
+            "old": "bhoddos-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bhoddos-2-exoenzymes",
+            "old": "bhoddos-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bhoddos-3-exoenzymes",
+            "old": "bhoddos-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bhoddos-4-exoenzymes",
+            "old": "bhoddos-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "extra-drones": {
+        "effects": [
+          {
+            "new": "bhoddos-1-meltdown",
+            "old": "bhoddos-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bhoddos-2-meltdown",
+            "old": "bhoddos-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bhoddos-3-meltdown",
+            "old": "bhoddos-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bhoddos-4-meltdown",
+            "old": "bhoddos-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "gills": {
+        "effects": [
+          {
+            "new": "bhoddos-spore-upgraded",
+            "old": "bhoddos-spore",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "sporopollenin-gills",
+            "old": "sporopollenin",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "biomass-sporopollenin-nerfed",
+            "old": "biomass-sporopollenin",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "biofactory-upgrade": {
+    "affected_entities": [
+      "biofactory-mk01",
+      "biofactory-mk02",
+      "biofactory-mk03",
+      "biofactory-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "compusun": {
+        "effects": [
+          {
+            "recipe": "carbon-black-phytoplankton",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "molecular-polyentomology": {
+        "effects": [
+          {
+            "recipe": "naphtha-arqad",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "resonant": {
+        "effects": [
+          {
+            "recipe": "nanofibrils-xyhiphoe",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "filtration-media-2-nanofibril-turd",
+            "old": "filtration-media-2",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "bioprinting-upgrade": {
+    "affected_entities": [
+      "bio-printer-mk01",
+      "bio-printer-mk02",
+      "bio-printer-mk03",
+      "bio-printer-mk04"
+    ],
+    "module_category": "bioprinting",
+    "sub_techs": {
+      "biomimetics": {
+        "effects": [
+          {
+            "consumption": 2.0,
+            "productivity": 0.15,
+            "speed": -1.0,
+            "type": "module-effects"
+          },
+          {
+            "new": "bio-printer-mk01-yag",
+            "old": "bio-printer-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bio-printer-mk02-yag",
+            "old": "bio-printer-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bio-printer-mk03-yag",
+            "old": "bio-printer-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bio-printer-mk04-yag",
+            "old": "bio-printer-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "covalent": {
+        "effects": [
+          {
+            "recipe": "stem-cell-recycle-1",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "stem-cell-recycle-2",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "stem-cell-recycle-3",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "high-viability": {
+        "effects": [
+          {
+            "new": "bio-scafold-with-lamp",
+            "old": "bio-scafold",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bio-scafold-2-with-lamp",
+            "old": "bio-scafold-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bio-scafold-3-with-lamp",
+            "old": "bio-scafold-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bio-scafold-4-with-lamp",
+            "old": "bio-scafold-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "bioreactor-upgrade": {
+    "affected_entities": [
+      "bio-reactor-mk01",
+      "bio-reactor-mk02",
+      "bio-reactor-mk03",
+      "bio-reactor-mk04"
+    ],
+    "module_category": "bio-reactor",
+    "sub_techs": {
+      "aerators": {
+        "effects": [
+          {
+            "new": "advanced-bio-reactor-mk01-turd1",
+            "old": "bio-reactor-mk01",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "advanced-bio-reactor-mk02-turd1",
+            "old": "bio-reactor-mk02",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "advanced-bio-reactor-mk03-turd1",
+            "old": "bio-reactor-mk03",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "advanced-bio-reactor-mk04-turd1",
+            "old": "bio-reactor-mk04",
+            "type": "machine-replacement"
+          },
+          {
+            "recipe": "path-1-advanced-recipe",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "baffles": {
+        "effects": [
+          {
+            "new": "advanced-bio-reactor-mk01-turd2",
+            "old": "bio-reactor-mk01",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "advanced-bio-reactor-mk02-turd2",
+            "old": "bio-reactor-mk02",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "advanced-bio-reactor-mk03-turd2",
+            "old": "bio-reactor-mk03",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "advanced-bio-reactor-mk04-turd2",
+            "old": "bio-reactor-mk04",
+            "type": "machine-replacement"
+          },
+          {
+            "recipe": "path-2-advanced-recipe",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "jacket": {
+        "effects": [
+          {
+            "new": "advanced-bio-reactor-mk01-turd3",
+            "old": "bio-reactor-mk01",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "advanced-bio-reactor-mk02-turd3",
+            "old": "bio-reactor-mk02",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "advanced-bio-reactor-mk03-turd3",
+            "old": "bio-reactor-mk03",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "advanced-bio-reactor-mk04-turd3",
+            "old": "bio-reactor-mk04",
+            "type": "machine-replacement"
+          },
+          {
+            "recipe": "path-3-advanced-recipe",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "cadaveric-arum-upgrade": {
+    "affected_entities": [
+      "cadaveric-arum-mk01",
+      "cadaveric-arum-mk02",
+      "cadaveric-arum-mk03",
+      "cadaveric-arum-mk04"
+    ],
+    "module_category": "arum",
+    "sub_techs": {
+      "acid-comtemplator": {
+        "effects": [
+          {
+            "new": "cadaveric-arum-1-soil",
+            "old": "cadaveric-arum-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cadaveric-arum-2-soil",
+            "old": "cadaveric-arum-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cadaveric-arum-3-soil",
+            "old": "cadaveric-arum-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cadaveric-arum-4-soil",
+            "old": "cadaveric-arum-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "e-photo": {
+        "effects": [
+          {
+            "consumption": 2.0,
+            "type": "module-effects"
+          },
+          {
+            "new": "cadaveric-arum-1-msa",
+            "old": "cadaveric-arum-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cadaveric-arum-2-msa",
+            "old": "cadaveric-arum-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cadaveric-arum-3-msa",
+            "old": "cadaveric-arum-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cadaveric-arum-4-msa",
+            "old": "cadaveric-arum-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "solar-scope": {
+        "effects": [
+          {
+            "consumption": -0.5,
+            "productivity": 0.14,
+            "speed": 0.1,
+            "type": "module-effects"
+          },
+          {
+            "new": "cadaveric-arum-mk01-with-nanofibrils",
+            "old": "cadaveric-arum-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cadaveric-arum-mk02-with-nanofibrils",
+            "old": "cadaveric-arum-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cadaveric-arum-mk03-with-nanofibrils",
+            "old": "cadaveric-arum-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cadaveric-arum-mk04-with-nanofibrils",
+            "old": "cadaveric-arum-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "compost-upgrade": {
+    "affected_entities": [
+      "compost-plant-mk01",
+      "compost-plant-mk02",
+      "compost-plant-mk03",
+      "compost-plant-mk04"
+    ],
+    "module_category": "compost-plant",
+    "sub_techs": {
+      "constant": {
+        "effects": [
+          {
+            "consumption": 0.45,
+            "productivity": 0.0,
+            "speed": 0.3,
+            "type": "module-effects"
+          },
+          {
+            "new": "fine-powdered-biomass-irragration",
+            "old": "fine-powdered-biomass",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "compost-plant-mk01-with-pump",
+            "old": "compost-plant-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "compost-plant-mk02-with-pump",
+            "old": "compost-plant-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "compost-plant-mk03-with-pump",
+            "old": "compost-plant-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "compost-plant-mk04-with-pump",
+            "old": "compost-plant-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "humus": {
+        "effects": [
+          {
+            "new": "compost-plant-mk01-turd",
+            "old": "compost-plant-mk01",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "compost-plant-mk02-turd",
+            "old": "compost-plant-mk02",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "compost-plant-mk03-turd",
+            "old": "compost-plant-mk03",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "compost-plant-mk04-turd",
+            "old": "compost-plant-mk04",
+            "type": "machine-replacement"
+          },
+          {
+            "recipe": "cheap-retrovirus",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "biomass-destruction",
+            "type": "unlock-recipe"
+          },
+          {
+            "also_unlocked_by_techs": true,
+            "recipe": "sweet-syrup",
+            "type": "unlock-recipe"
+          },
+          {
+            "also_unlocked_by_techs": true,
+            "recipe": "a-molasse",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "worm-hotel": {
+        "effects": [
+          {
+            "recipe": "worm",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "worm-stone",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "worm-wood",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "worm-coarse",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "worm-manure",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "cottongut-upgrade": {
+    "affected_entities": [
+      "prandium-lab-mk01",
+      "prandium-lab-mk02",
+      "prandium-lab-mk03",
+      "prandium-lab-mk04"
+    ],
+    "module_category": "cottongut",
+    "sub_techs": {
+      "igm": {
+        "effects": [
+          {
+            "new": "cottongut-science-red-seeds-80-20",
+            "old": "cottongut-science-red-seeds",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cottongut-science-green-seeds-80-20",
+            "old": "cottongut-science-green-seeds",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cottongut-science-blue-seeds-80-20",
+            "old": "cottongut-science-blue-seeds",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cottongut-science-py-seeds-80-20",
+            "old": "cottongut-science-py-seeds",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cottongut-science-prod-seeds-80-20",
+            "old": "cottongut-science-prod-seeds",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "denatured-seismite-2-80-20",
+            "old": "denatured-seismite-2",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "ts": {
+        "effects": [
+          {
+            "recipe": "cottongut-food-03",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "caged-cottongut-1-cannibal",
+            "old": "caged-cottongut-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-cottongut-2-cannibal",
+            "old": "caged-cottongut-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-cottongut-3-cannibal",
+            "old": "caged-cottongut-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-cottongut-4-cannibal",
+            "old": "caged-cottongut-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "ud": {
+        "effects": [
+          {
+            "consumption": 0.25,
+            "productivity": 0.1,
+            "speed": 0.3,
+            "type": "module-effects"
+          },
+          {
+            "new": "prandium-lab-mk01-ultrasound",
+            "old": "prandium-lab-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "prandium-lab-mk02-ultrasound",
+            "old": "prandium-lab-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "prandium-lab-mk03-ultrasound",
+            "old": "prandium-lab-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "prandium-lab-mk04-ultrasound",
+            "old": "prandium-lab-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "creature-chamber-upgrade": {
+    "affected_entities": [
+      "creature-chamber-mk01",
+      "creature-chamber-mk02",
+      "creature-chamber-mk03",
+      "creature-chamber-mk04"
+    ],
+    "module_category": "creature-chamber",
+    "sub_techs": {
+      "cc": {
+        "effects": [
+          {
+            "new": "digosaurus-turd",
+            "old": "digosaurus",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "thikat-turd",
+            "old": "thikat",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "work-o-dile-turd",
+            "old": "work-o-dile",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caravan-turd",
+            "old": "caravan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "flyavan-turd",
+            "old": "flyavan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nukavan-turd",
+            "old": "nukavan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fluidavan-turd",
+            "old": "fluidavan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fluidflyavan-turd",
+            "old": "fluidflyavan",
+            "type": "recipe-replacement"
+          },
+          {
+            "recipe": "digosaurus-convert-from-base",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "thikat-convert-from-base",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "work-o-dile-convert-from-base",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "caravan-convert-from-base",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "flyavan-convert-from-base",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "nukavan-convert-from-base",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "fluidavan-convert-from-base",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "fluidflyavan-convert-from-base",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "nexelit-from-dried-meat-digosaurus-turd",
+            "old": "nexelit-from-dried-meat-digosaurus",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-dried-meat-thikat-turd",
+            "old": "nexelit-from-dried-meat-thikat",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-dried-meat-work-o-dile-turd",
+            "old": "nexelit-from-dried-meat-work-o-dile",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-guts-digosaurus-turd",
+            "old": "nexelit-from-guts-digosaurus",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-guts-thikat-turd",
+            "old": "nexelit-from-guts-thikat",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-guts-work-o-dile-turd",
+            "old": "nexelit-from-guts-work-o-dile",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-meat-digosaurus-turd",
+            "old": "nexelit-from-meat-digosaurus",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-meat-thikat-turd",
+            "old": "nexelit-from-meat-thikat",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-meat-work-o-dile-turd",
+            "old": "nexelit-from-meat-work-o-dile",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-workers-food-02-digosaurus-turd",
+            "old": "nexelit-from-workers-food-02-digosaurus",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-workers-food-02-thikat-turd",
+            "old": "nexelit-from-workers-food-02-thikat",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-workers-food-02-work-o-dile-turd",
+            "old": "nexelit-from-workers-food-02-work-o-dile",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-workers-food-03-digosaurus-turd",
+            "old": "nexelit-from-workers-food-03-digosaurus",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-workers-food-03-thikat-turd",
+            "old": "nexelit-from-workers-food-03-thikat",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-workers-food-03-work-o-dile-turd",
+            "old": "nexelit-from-workers-food-03-work-o-dile",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-workers-food-digosaurus-turd",
+            "old": "nexelit-from-workers-food-digosaurus",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-workers-food-thikat-turd",
+            "old": "nexelit-from-workers-food-thikat",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nexelit-from-workers-food-work-o-dile-turd",
+            "old": "nexelit-from-workers-food-work-o-dile",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "neural-fusion": {
+        "effects": [
+          {
+            "consumption": 10.0,
+            "productivity": 0.0,
+            "speed": 10.0,
+            "type": "module-effects"
+          },
+          {
+            "also_unlocked_by_techs": true,
+            "recipe": "arthurian-codex",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "creature-chamber-mk01-arthurian",
+            "old": "creature-chamber-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "creature-chamber-mk02-arthurian",
+            "old": "creature-chamber-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "creature-chamber-mk03-arthurian",
+            "old": "creature-chamber-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "creature-chamber-mk04-arthurian",
+            "old": "creature-chamber-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "respiratory": {
+        "effects": [
+          {
+            "consumption": 3.0,
+            "productivity": 0.0,
+            "speed": -0.1,
+            "type": "module-effects"
+          },
+          {
+            "new": "antelope-earth-sample-turd",
+            "old": "antelope",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arqad-earth-sample-turd",
+            "old": "arqad",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "arthurian-earth-sample-turd",
+            "old": "arthurian",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "auog-earth-sample-turd",
+            "old": "auog",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "bioport-earth-sample-turd",
+            "old": "bioport",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caravan-earth-sample-turd",
+            "old": "caravan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "chorkok-earth-sample-turd",
+            "old": "chorkok",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cottongut-earth-sample-turd",
+            "old": "cottongut",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "crawdad-earth-sample-turd",
+            "old": "crawdad",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-earth-sample-turd",
+            "old": "dhilmos",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "digosaurus-earth-sample-turd",
+            "old": "digosaurus",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dingrido-earth-sample-turd",
+            "old": "dingrido",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dingrits-earth-sample-turd",
+            "old": "dingrits",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fluidavan-earth-sample-turd",
+            "old": "fluidavan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fluidflyavan-earth-sample-turd",
+            "old": "fluidflyavan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "flyavan-earth-sample-turd",
+            "old": "flyavan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "gobachov-earth-sample-turd",
+            "old": "gobachov",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "huzu-earth-sample-turd",
+            "old": "huzu",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-earth-sample-turd",
+            "old": "korlex",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-earth-sample-turd",
+            "old": "mukmoux",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "nukavan-earth-sample-turd",
+            "old": "nukavan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-earth-sample-turd",
+            "old": "numal",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ocula-earth-sample-turd",
+            "old": "ocula",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phadai-earth-sample-turd",
+            "old": "phadai",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phadaisus-earth-sample-turd",
+            "old": "phadaisus",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-earth-sample-turd",
+            "old": "phagnot",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "provider-tank-earth-sample-turd",
+            "old": "provider-tank",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "requester-tank-earth-sample-turd",
+            "old": "requester-tank",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "scrondrix-earth-sample-turd",
+            "old": "scrondrix",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "sea-sponge-earth-sample-turd",
+            "old": "sea-sponge",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "simik-earth-sample-turd",
+            "old": "simik",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "spidertron-earth-sample-turd",
+            "old": "spidertron",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "thikat-earth-sample-turd",
+            "old": "thikat",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-earth-sample-turd",
+            "old": "trits",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ulric-earth-sample-turd",
+            "old": "ulric",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vessel-earth-sample-turd",
+            "old": "vessel",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vessel-to-ground-earth-sample-turd",
+            "old": "vessel-to-ground",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vonix-earth-sample-turd",
+            "old": "vonix",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-earth-sample-turd",
+            "old": "vrauks",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "work-o-dile-earth-sample-turd",
+            "old": "work-o-dile",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xeno-earth-sample-turd",
+            "old": "xeno",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xyhiphoe-earth-sample-turd",
+            "old": "xyhiphoe",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir1-earth-sample-turd",
+            "old": "zipir1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zungror-earth-sample-turd",
+            "old": "zungror",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "cridren-upgrade": {
+    "affected_entities": [
+      "cridren-enclosure-mk01",
+      "cridren-enclosure-mk02",
+      "cridren-enclosure-mk03",
+      "cridren-enclosure-mk04"
+    ],
+    "module_category": "cridren",
+    "sub_techs": {
+      "mufflers": {
+        "effects": [
+          {
+            "consumption": -0.25,
+            "productivity": 0.1,
+            "speed": 0.1,
+            "type": "module-effects"
+          },
+          {
+            "new": "cridren-enclosure-mk01-with-mufflers",
+            "old": "cridren-enclosure-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cridren-enclosure-mk02-with-mufflers",
+            "old": "cridren-enclosure-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cridren-enclosure-mk03-with-mufflers",
+            "old": "cridren-enclosure-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cridren-enclosure-mk04-with-mufflers",
+            "old": "cridren-enclosure-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "neural-cranio": {
+        "effects": [
+          {
+            "new": "cridren-1-neural-cranio",
+            "old": "cridren-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cridren-2-neural-cranio",
+            "old": "cridren-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cridren-3-neural-cranio",
+            "old": "cridren-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "cridren-4-neural-cranio",
+            "old": "cridren-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "sixth-layer": {
+        "effects": [
+          {
+            "recipe": "cridren-sixth-layer-ethylene-chlorohydrin",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "cridren-sixth-layer-organic-acid-anhydride",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "data-array-upgrade": {
+    "affected_entities": [
+      "data-array"
+    ],
+    "module_category": "data-array",
+    "sub_techs": {
+      "booster": {
+        "effects": [
+          {
+            "consumption": 20.0,
+            "productivity": 0.1,
+            "type": "module-effects"
+          }
+        ]
+      },
+      "dbwt": {
+        "effects": [
+          {
+            "recipe": "earth-generic-sample-duplication",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "solar-p": {
+        "effects": [
+          {
+            "consumption": -0.3,
+            "speed": 0.3,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "solar-panel-equipment-cheap",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "data-array-with-solar",
+            "old": "data-array",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "dhilmos-upgrade": {
+    "affected_entities": [
+      "dhilmos-pool-mk01",
+      "dhilmos-pool-mk02",
+      "dhilmos-pool-mk03",
+      "dhilmos-pool-mk04"
+    ],
+    "module_category": "dhilmos",
+    "sub_techs": {
+      "cover": {
+        "effects": [
+          {
+            "productivity": 0.16,
+            "type": "module-effects"
+          },
+          {
+            "new": "dhilmos-1-cover",
+            "old": "dhilmos-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-2-cover",
+            "old": "dhilmos-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-3-cover",
+            "old": "dhilmos-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-4-cover",
+            "old": "dhilmos-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "double-intake": {
+        "effects": [
+          {
+            "consumption": -0.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "dhilmos-1-double-intake",
+            "old": "dhilmos-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-2-double-intake",
+            "old": "dhilmos-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-3-double-intake",
+            "old": "dhilmos-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-4-double-intake",
+            "old": "dhilmos-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "skimmer": {
+        "effects": [
+          {
+            "consumption": 0.2,
+            "speed": 0.2,
+            "type": "module-effects"
+          },
+          {
+            "new": "dhilmos-1-skimmer",
+            "old": "dhilmos-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-2-skimmer",
+            "old": "dhilmos-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-3-skimmer",
+            "old": "dhilmos-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-4-skimmer",
+            "old": "dhilmos-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-egg-1-skimmer",
+            "old": "dhilmos-egg-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-egg-2-skimmer",
+            "old": "dhilmos-egg-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-egg-3-skimmer",
+            "old": "dhilmos-egg-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dhilmos-egg-4-skimmer",
+            "old": "dhilmos-egg-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "dingrits-upgrade": {
+    "affected_entities": [
+      "dingrits-pack-mk01",
+      "dingrits-pack-mk02",
+      "dingrits-pack-mk03",
+      "dingrits-pack-mk04"
+    ],
+    "module_category": "dingrits",
+    "sub_techs": {
+      "alpha": {
+        "effects": [
+          {
+            "recipe": "dingrits-alpha",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "c-mutation": {
+        "effects": [
+          {
+            "new": "snarer-heart-mutation",
+            "old": "snarer-heart",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "space-suit-mutation",
+            "old": "space-suit",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "space-dingrit-mutation",
+            "old": "space-dingrit",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "training": {
+        "effects": [
+          {
+            "new": "dingrits-1-training",
+            "old": "dingrits-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dingrits-2-training",
+            "old": "dingrits-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dingrits-3-training",
+            "old": "dingrits-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "dingrits-4-training",
+            "old": "dingrits-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "fast-wood-forestry-upgrade": {
+    "affected_entities": [
+      "fwf-mk01",
+      "fwf-mk02",
+      "fwf-mk03",
+      "fwf-mk04"
+    ],
+    "module_category": "tree",
+    "sub_techs": {
+      "dry-storage": {
+        "effects": [
+          {
+            "new": "fiber-dry-storage",
+            "old": "fiber-01",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "selective-heads": {
+        "effects": [
+          {
+            "new": "log-wood-fast",
+            "old": "log-wood",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "self-generation": {
+        "effects": [
+          {
+            "consumption": -0.5,
+            "productivity": 0.5,
+            "speed": 0.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "fwf-mk01-with-furnace",
+            "old": "fwf-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "log3-cheap",
+            "old": "log3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "log6-cheap",
+            "old": "log6",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "fawogae-upgrade": {
+    "affected_entities": [
+      "fawogae-plantation-mk01",
+      "fawogae-plantation-mk02",
+      "fawogae-plantation-mk03",
+      "fawogae-plantation-mk04"
+    ],
+    "module_category": "fawogae",
+    "sub_techs": {
+      "acidosis": {
+        "effects": [
+          {
+            "speed": 0.1,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "desulfurizator-unit",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "acid-gas-fawogae",
+            "type": "unlock-recipe"
+          },
+          {
+            "also_unlocked_by_techs": true,
+            "recipe": "xeno-codex",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "fawogae-sample-with-xeno-codex",
+            "old": "fawogae-sample",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-mk02-with-xeno-codex",
+            "old": "fawogae-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-mk03-with-xeno-codex",
+            "old": "fawogae-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-mk04-with-xeno-codex",
+            "old": "fawogae-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "dry": {
+        "effects": [
+          {
+            "consumption": 3.5,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "coal-fawogae-buffed",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "fawogae-plantation-mk01-with-pressure-pump",
+            "old": "fawogae-plantation-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-plantation-mk02-with-pressure-pump",
+            "old": "fawogae-plantation-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-plantation-mk03-with-pressure-pump",
+            "old": "fawogae-plantation-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-plantation-mk04-with-pressure-pump",
+            "old": "fawogae-plantation-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "n2-ferti": {
+        "effects": [
+          {
+            "new": "fawogae-1-nitrogen",
+            "old": "fawogae-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-2-nitrogen",
+            "old": "fawogae-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-3-nitrogen",
+            "old": "fawogae-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-4-nitrogen",
+            "old": "fawogae-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fawogae-5-nitrogen",
+            "old": "fawogae-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "fish-upgrade": {
+    "affected_entities": [
+      "fish-farm-mk01",
+      "fish-farm-mk02",
+      "fish-farm-mk03",
+      "fish-farm-mk04"
+    ],
+    "module_category": "fish",
+    "sub_techs": {
+      "a-select": {
+        "effects": [
+          {
+            "new": "breed-fish-1-agressive-selection",
+            "old": "breed-fish-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "breed-fish-2-agressive-selection",
+            "old": "breed-fish-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "breed-fish-3-agressive-selection",
+            "old": "breed-fish-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "breed-fish-4-agressive-selection",
+            "old": "breed-fish-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "dosing-pump": {
+        "effects": [
+          {
+            "new": "fish-farm-mk01-turd",
+            "old": "fish-farm-mk01",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "fish-farm-mk02-turd",
+            "old": "fish-farm-mk02",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "fish-farm-mk03-turd",
+            "old": "fish-farm-mk03",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "fish-farm-mk04-turd",
+            "old": "fish-farm-mk04",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "breed-fish-egg-1-doused",
+            "old": "breed-fish-egg-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "breed-fish-egg-2-doused",
+            "old": "breed-fish-egg-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "breed-fish-egg-3-doused",
+            "old": "breed-fish-egg-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "breed-fish-egg-4-doused",
+            "old": "breed-fish-egg-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "temp-control": {
+        "effects": [
+          {
+            "new": "fish-hydrolysate-cooling",
+            "old": "fish-hydrolysate",
+            "type": "recipe-replacement"
+          },
+          {
+            "recipe": "cyanic-acid-from-fish-hydrolysate",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "genlab-upgrade": {
+    "affected_entities": [
+      "genlab-mk01",
+      "genlab-mk02",
+      "genlab-mk03",
+      "genlab-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "dwx": {
+        "effects": [
+          {
+            "new": "hmas-pvp",
+            "old": "hmas",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "enn": {
+        "effects": [
+          {
+            "new": "enzyme-pks-nickel-carbonyl",
+            "old": "enzyme-pks",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "hsn": {
+        "effects": [
+          {
+            "new": "adam42-gen-laser",
+            "old": "adam42-gen",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "grod-upgrade": {
+    "affected_entities": [
+      "grods-swamp-mk01",
+      "grods-swamp-mk02",
+      "grods-swamp-mk03",
+      "grods-swamp-mk04"
+    ],
+    "module_category": "grod",
+    "sub_techs": {
+      "carbide-c": {
+        "effects": [
+          {
+            "consumption": -0.5,
+            "productivity": 0.25,
+            "speed": -0.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "grod-seeds-heavy-water",
+            "old": "grod-seeds",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-1-dry",
+            "old": "grod-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-2-dry",
+            "old": "grod-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-3-dry",
+            "old": "grod-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-4-dry",
+            "old": "grod-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "ground-irrigation": {
+        "effects": [
+          {
+            "new": "grod-al-tailings",
+            "old": "grod-al",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-pb-tailings",
+            "old": "grod-pb",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-sn-tailings",
+            "old": "grod-sn",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-al-2-tailings",
+            "old": "grod-al-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-pb-2-tailings",
+            "old": "grod-pb-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-sn-2-tailings",
+            "old": "grod-sn-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-al-3-tailings",
+            "old": "grod-al-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-pb-3-tailings",
+            "old": "grod-pb-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-sn-3-tailings",
+            "old": "grod-sn-3",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "hi-sprinkler": {
+        "effects": [
+          {
+            "new": "grod-1-pressured",
+            "old": "grod-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-2-pressured",
+            "old": "grod-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-3-pressured",
+            "old": "grod-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "grod-4-pressured",
+            "old": "grod-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "guar-upgrade": {
+    "affected_entities": [
+      "guar-gum-plantation",
+      "guar-gum-plantation-mk02",
+      "guar-gum-plantation-mk03",
+      "guar-gum-plantation-mk04"
+    ],
+    "module_category": "guar",
+    "sub_techs": {
+      "aquaguar": {
+        "effects": [
+          {
+            "new": "guar-1-aquaguar",
+            "old": "guar-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "guar-2-aquaguar",
+            "old": "guar-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "guar-3-aquaguar",
+            "old": "guar-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "guar-4-aquaguar",
+            "old": "guar-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "guarpulse": {
+        "effects": [
+          {
+            "recipe": "alcl3",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "fungicide",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "guar-1-guarpulse",
+            "old": "guar-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "guar-2-guarpulse",
+            "old": "guar-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "guar-3-guarpulse",
+            "old": "guar-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "guar-4-guarpulse",
+            "old": "guar-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "hh": {
+        "effects": [
+          {
+            "productivity": 0.05,
+            "speed": 0.35,
+            "type": "module-effects"
+          },
+          {
+            "new": "guar-gum-plantation-with-bots",
+            "old": "guar-gum-plantation",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "guar-gum-plantation-mk02-with-bots",
+            "old": "guar-gum-plantation-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "guar-gum-plantation-mk03-with-bots",
+            "old": "guar-gum-plantation-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "guar-gum-plantation-mk04-with-bots",
+            "old": "guar-gum-plantation-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "incubator-upgrade": {
+    "affected_entities": [
+      "incubator-mk01",
+      "incubator-mk02",
+      "incubator-mk03",
+      "incubator-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "gs": {
+        "effects": [
+          {
+            "new": "manure-bacteria-fish",
+            "old": "manure-bacteria",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "icd": {
+        "effects": [
+          {
+            "new": "bio-sample-icd",
+            "old": "bio-sample",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "zero": {
+        "effects": [
+          {
+            "new": "zogna-bacteria-darkness",
+            "old": "zogna-bacteria",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "kicalk-upgrade": {
+    "affected_entities": [
+      "kicalk-plantation-mk01",
+      "kicalk-plantation-mk02",
+      "kicalk-plantation-mk03",
+      "kicalk-plantation-mk04"
+    ],
+    "module_category": "kicalk",
+    "sub_techs": {
+      "crop-rotation": {
+        "effects": [
+          {
+            "new": "kicalk-1-rotation",
+            "old": "kicalk-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-2-rotation",
+            "old": "kicalk-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-3-rotation",
+            "old": "kicalk-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-4-rotation",
+            "old": "kicalk-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-5-rotation",
+            "old": "kicalk-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "extra-water": {
+        "effects": [
+          {
+            "new": "kicalk-1-saline",
+            "old": "kicalk-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-2-saline",
+            "old": "kicalk-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-3-saline",
+            "old": "kicalk-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-4-saline",
+            "old": "kicalk-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-5-saline",
+            "old": "kicalk-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "wire-netting": {
+        "effects": [
+          {
+            "recipe": "biomass-kicalk-dry",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "kicalk-dry-bedding",
+            "type": "unlock-recipe"
+          },
+          {
+            "also_unlocked_by_techs": true,
+            "recipe": "heatsink",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "heating-system-cheap",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "kicalk-plantation-mk01-with-mesh",
+            "old": "kicalk-plantation-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-plantation-mk02-with-mesh",
+            "old": "kicalk-plantation-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-plantation-mk03-with-mesh",
+            "old": "kicalk-plantation-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-plantation-mk04-with-mesh",
+            "old": "kicalk-plantation-mk04",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-1-dry",
+            "old": "kicalk-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-2-dry",
+            "old": "kicalk-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-3-dry",
+            "old": "kicalk-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-4-dry",
+            "old": "kicalk-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kicalk-5-dry",
+            "old": "kicalk-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "kmauts-upgrade": {
+    "affected_entities": [
+      "kmauts-enclosure-mk01",
+      "kmauts-enclosure-mk02",
+      "kmauts-enclosure-mk03",
+      "kmauts-enclosure-mk04"
+    ],
+    "module_category": "kmauts",
+    "sub_techs": {
+      "eye-out": {
+        "effects": [
+          {
+            "new": "kmauts-cub-1-eye-out",
+            "old": "kmauts-cub-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-cub-2-eye-out",
+            "old": "kmauts-cub-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-cub-3-eye-out",
+            "old": "kmauts-cub-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-cub-4-eye-out",
+            "old": "kmauts-cub-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "moult-recycle": {
+        "effects": [
+          {
+            "new": "kmauts-ration-chitin",
+            "old": "kmauts-ration",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "sex-ratio": {
+        "effects": [
+          {
+            "new": "kmauts-cub-1-ratio",
+            "old": "kmauts-cub-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-cub-2-ratio",
+            "old": "kmauts-cub-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-cub-3-ratio",
+            "old": "kmauts-cub-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-cub-4-ratio",
+            "old": "kmauts-cub-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-1-ratio",
+            "old": "kmauts-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-2-ratio",
+            "old": "kmauts-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-3-ratio",
+            "old": "kmauts-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "kmauts-4-ratio",
+            "old": "kmauts-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "korlex-upgrade": {
+    "affected_entities": [
+      "ez-ranch-mk01",
+      "ez-ranch-mk02",
+      "ez-ranch-mk03",
+      "ez-ranch-mk04"
+    ],
+    "module_category": "korlex",
+    "sub_techs": {
+      "high-pressure": {
+        "effects": [
+          {
+            "recipe": "kimberlite-into-lime",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "korlex-milk-1-pressured",
+            "old": "korlex-milk-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-milk-2-pressured",
+            "old": "korlex-milk-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-milk-3-pressured",
+            "old": "korlex-milk-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-milk-4-pressured",
+            "old": "korlex-milk-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "multi-tit": {
+        "effects": [
+          {
+            "new": "korlex-milk-1-doubled",
+            "old": "korlex-milk-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-milk-2-doubled",
+            "old": "korlex-milk-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-milk-3-doubled",
+            "old": "korlex-milk-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-milk-4-doubled",
+            "old": "korlex-milk-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-1-slowed",
+            "old": "korlex-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-2-slowed",
+            "old": "korlex-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-3-slowed",
+            "old": "korlex-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "korlex-4-slowed",
+            "old": "korlex-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "nx-heat-pump": {
+        "effects": [
+          {
+            "consumption": -0.25,
+            "productivity": 0.1,
+            "speed": 0.3,
+            "type": "module-effects"
+          },
+          {
+            "new": "ez-ranch-mk01-with-nexelit",
+            "old": "ez-ranch-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ez-ranch-mk02-with-nexelit",
+            "old": "ez-ranch-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ez-ranch-mk03-with-nexelit",
+            "old": "ez-ranch-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ez-ranch-mk04-with-nexelit",
+            "old": "ez-ranch-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "moondrop-upgrade": {
+    "affected_entities": [
+      "moondrop-greenhouse-mk01",
+      "moondrop-greenhouse-mk02",
+      "moondrop-greenhouse-mk03",
+      "moondrop-greenhouse-mk04"
+    ],
+    "module_category": "moondrop",
+    "sub_techs": {
+      "carbon-capture": {
+        "effects": [
+          {
+            "consumption": 2.0,
+            "speed": 0.5,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "moondrop-co2",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "cu": {
+        "effects": [
+          {
+            "new": "moondrop-1-cu",
+            "old": "moondrop-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "moondrop-2-cu",
+            "old": "moondrop-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "moondrop-3-cu",
+            "old": "moondrop-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "moondrop-4-cu",
+            "old": "moondrop-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "moondrop-5-cu",
+            "old": "moondrop-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "moon": {
+        "effects": [
+          {
+            "productivity": 0.35,
+            "speed": -0.5,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "methane-co2-with-lamp",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "moss-upgrade": {
+    "affected_entities": [
+      "moss-farm-mk01",
+      "moss-farm-mk02",
+      "moss-farm-mk03",
+      "moss-farm-mk04"
+    ],
+    "module_category": "moss",
+    "sub_techs": {
+      "hd-moss": {
+        "effects": [
+          {
+            "consumption": 1.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "Moss-1-without-sludge",
+            "old": "Moss-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-2-without-sludge",
+            "old": "Moss-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-3-without-sludge",
+            "old": "Moss-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-4-without-sludge",
+            "old": "Moss-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-5-without-sludge",
+            "old": "Moss-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "inbuilt-moss": {
+        "effects": [
+          {
+            "pollution": -2.5,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "unrefine-refsyngas",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "unrefine-refined-natural-gas",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "moss-farm-mk01-with-bioreactor",
+            "old": "moss-farm-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "moss-farm-mk02-with-bioreactor",
+            "old": "moss-farm-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "moss-farm-mk03-with-bioreactor",
+            "old": "moss-farm-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "moss-farm-mk04-with-bioreactor",
+            "old": "moss-farm-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "remove-muddy-sludge": {
+        "effects": [
+          {
+            "new": "Moss-1-without-sludge-for-real",
+            "old": "Moss-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-2-without-sludge-for-real",
+            "old": "Moss-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-3-without-sludge-for-real",
+            "old": "Moss-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-4-without-sludge-for-real",
+            "old": "Moss-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-5-without-sludge-for-real",
+            "old": "Moss-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "spores": {
+        "effects": [
+          {
+            "recipe": "chlorinated-water",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "Moss-1-chlorinated",
+            "old": "Moss-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-2-chlorinated",
+            "old": "Moss-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-3-chlorinated",
+            "old": "Moss-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-4-chlorinated",
+            "old": "Moss-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Moss-5-chlorinated",
+            "old": "Moss-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "mukmoux-upgrade": {
+    "affected_entities": [
+      "mukmoux-pasture-mk01",
+      "mukmoux-pasture-mk02",
+      "mukmoux-pasture-mk03",
+      "mukmoux-pasture-mk04"
+    ],
+    "module_category": "mukmoux",
+    "sub_techs": {
+      "bip": {
+        "effects": [
+          {
+            "new": "mukmoux-1-bip",
+            "old": "mukmoux-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-2-bip",
+            "old": "mukmoux-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-3-bip",
+            "old": "mukmoux-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-4-bip",
+            "old": "mukmoux-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-manure-1-mukmoux-turd",
+            "old": "mukmoux-manure-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-manure-2-mukmoux-turd",
+            "old": "mukmoux-manure-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-manure-3-mukmoux-turd",
+            "old": "mukmoux-manure-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-manure-4-mukmoux-turd",
+            "old": "mukmoux-manure-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-pasture-mk01-with-electronics",
+            "old": "mukmoux-pasture-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-pasture-mk02-with-electronics",
+            "old": "mukmoux-pasture-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-pasture-mk03-with-electronics",
+            "old": "mukmoux-pasture-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-pasture-mk04-with-electronics",
+            "old": "mukmoux-pasture-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "think-collar": {
+        "effects": [
+          {
+            "productivity": 0.8,
+            "speed": -0.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "mukmoux-calf-1-microchip",
+            "old": "mukmoux-calf-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-calf-2-microchip",
+            "old": "mukmoux-calf-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-calf-3-microchip",
+            "old": "mukmoux-calf-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "mukmoux-calf-4-microchip",
+            "old": "mukmoux-calf-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "zero-cross": {
+        "effects": [
+          {
+            "recipe": "artifical-insemination",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "navens-upgrade": {
+    "affected_entities": [
+      "navens-culture-mk01",
+      "navens-culture-mk02",
+      "navens-culture-mk03",
+      "navens-culture-mk04"
+    ],
+    "module_category": "navens",
+    "sub_techs": {
+      "cytotoxicity": {
+        "effects": [
+          {
+            "speed": 0.08,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "pre-pesticide-01-navens",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "navens-sample-with-vonix-gen",
+            "old": "navens-sample",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "lichen": {
+        "effects": [
+          {
+            "recipe": "full-render-navens-abomination",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "navens-1-abomination",
+            "old": "navens-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "navens-2-abomination",
+            "old": "navens-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "navens-3-abomination",
+            "old": "navens-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "navens-4-abomination",
+            "old": "navens-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "pre-sterilization": {
+        "effects": [
+          {
+            "consumption": 5.0,
+            "productivity": 0.2,
+            "type": "module-effects"
+          },
+          {
+            "new": "navens-spore-sterilization",
+            "old": "navens-spore",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "navens-spore-mk02-sterilization",
+            "old": "navens-spore-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "navens-spore-mk03-sterilization",
+            "old": "navens-spore-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "navens-spore-mk04-sterilization",
+            "old": "navens-spore-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "numal-upgrade": {
+    "affected_entities": [
+      "numal-reef-mk01",
+      "numal-reef-mk02",
+      "numal-reef-mk03",
+      "numal-reef-mk04"
+    ],
+    "module_category": "numal",
+    "sub_techs": {
+      "d2o": {
+        "effects": [
+          {
+            "recipe": "aeroorgan-ink",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "aeroorgan-buffed",
+            "old": "aeroorgan",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-raising-1-deuterium",
+            "old": "numal-raising-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-raising-2-deuterium",
+            "old": "numal-raising-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-raising-3-deuterium",
+            "old": "numal-raising-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-raising-4-deuterium",
+            "old": "numal-raising-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-raising-5-deuterium",
+            "old": "numal-raising-5",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-raising-6-deuterium",
+            "old": "numal-raising-6",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "nc": {
+        "effects": [
+          {
+            "new": "numal-neutron",
+            "old": "numal",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-mk02-neutron",
+            "old": "numal-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-mk03-neutron",
+            "old": "numal-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-mk04-neutron",
+            "old": "numal-mk04",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-egg-1-neutron",
+            "old": "numal-egg-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-egg-2-neutron",
+            "old": "numal-egg-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-egg-3-neutron",
+            "old": "numal-egg-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-egg-4-neutron",
+            "old": "numal-egg-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-egg-5-neutron",
+            "old": "numal-egg-5",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "numal-egg-6-neutron",
+            "old": "numal-egg-6",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "neutron-bombardment": {
+        "effects": [
+          {
+            "new": "ex-gut-num-neodymium",
+            "old": "ex-gut-num",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "phadai-upgrade": {
+    "affected_entities": [
+      "phadai-enclosure-mk01",
+      "phadai-enclosure-mk02",
+      "phadai-enclosure-mk03",
+      "phadai-enclosure-mk04"
+    ],
+    "module_category": "phadai",
+    "sub_techs": {
+      "dubstep-track": {
+        "effects": [
+          {
+            "new": "Phadai-Dance-Dance-Revolution-1-dubstep",
+            "old": "Phadai-Dance-Dance-Revolution-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Phadai-Dance-Dance-Revolution-2-dubstep",
+            "old": "Phadai-Dance-Dance-Revolution-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Phadai-Dance-Dance-Revolution-3-dubstep",
+            "old": "Phadai-Dance-Dance-Revolution-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Phadai-Dance-Dance-Revolution-4-dubstep",
+            "old": "Phadai-Dance-Dance-Revolution-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "ethanol-boost": {
+        "effects": [
+          {
+            "productivity": 0.1,
+            "speed": 0.25,
+            "type": "module-effects"
+          },
+          {
+            "new": "energy-drinkb",
+            "old": "energy-drink",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "piezoelectric-floor": {
+        "effects": [
+          {
+            "new": "Phadai-Dance-Dance-Revolution-1-piezoelectric",
+            "old": "Phadai-Dance-Dance-Revolution-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Phadai-Dance-Dance-Revolution-2-piezoelectric",
+            "old": "Phadai-Dance-Dance-Revolution-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Phadai-Dance-Dance-Revolution-3-piezoelectric",
+            "old": "Phadai-Dance-Dance-Revolution-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Phadai-Dance-Dance-Revolution-4-piezoelectric",
+            "old": "Phadai-Dance-Dance-Revolution-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "phagnot-upgrade": {
+    "affected_entities": [
+      "phagnot-corral-mk01",
+      "phagnot-corral-mk02",
+      "phagnot-corral-mk03",
+      "phagnot-corral-mk04"
+    ],
+    "module_category": "phagnot",
+    "sub_techs": {
+      "hr": {
+        "effects": [
+          {
+            "new": "phagnot-1-kicalk",
+            "old": "phagnot-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-2-kicalk",
+            "old": "phagnot-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-3-kicalk",
+            "old": "phagnot-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-4-kicalk",
+            "old": "phagnot-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-cub-1-kicalk",
+            "old": "phagnot-cub-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-cub-2-kicalk",
+            "old": "phagnot-cub-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-cub-3-kicalk",
+            "old": "phagnot-cub-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-cub-4-kicalk",
+            "old": "phagnot-cub-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-food-01-kicalk",
+            "old": "phagnot-food-01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-food-02-kicalk",
+            "old": "phagnot-food-02",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "leader": {
+        "effects": [
+          {
+            "recipe": "gas-bladder-to-deuterium",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "gas-bladder-to-dry-gas-stream",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "socialization": {
+        "effects": [
+          {
+            "new": "phagnot-cub-1-fast",
+            "old": "phagnot-cub-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-cub-2-fast",
+            "old": "phagnot-cub-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-cub-3-fast",
+            "old": "phagnot-cub-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "phagnot-cub-4-fast",
+            "old": "phagnot-cub-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "ralesia-upgrade": {
+    "affected_entities": [
+      "ralesia-plantation-mk01",
+      "ralesia-plantation-mk02",
+      "ralesia-plantation-mk03",
+      "ralesia-plantation-mk04"
+    ],
+    "module_category": "ralesia",
+    "sub_techs": {
+      "h2-recycle": {
+        "effects": [
+          {
+            "new": "ralesia-1-hydrogen-burn",
+            "old": "ralesia-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ralesia-2-hydrogen-burn",
+            "old": "ralesia-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ralesia-3-hydrogen-burn",
+            "old": "ralesia-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ralesia-4-hydrogen-burn",
+            "old": "ralesia-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "improved-burst": {
+        "effects": [
+          {
+            "recipe": "paper-towel",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "ralesia-seeds-paper-towel",
+            "old": "ralesia-seeds",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "sun-concentration": {
+        "effects": [
+          {
+            "speed": 0.12,
+            "type": "module-effects"
+          },
+          {
+            "new": "ralesia-plantation-mk01-with-ceramic",
+            "old": "ralesia-plantation-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ralesia-plantation-mk02-with-ceramic",
+            "old": "ralesia-plantation-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ralesia-plantation-mk03-with-ceramic",
+            "old": "ralesia-plantation-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ralesia-plantation-mk04-with-ceramic",
+            "old": "ralesia-plantation-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "rennea-upgrade": {
+    "affected_entities": [
+      "rennea-plantation-mk01",
+      "rennea-plantation-mk02",
+      "rennea-plantation-mk03",
+      "rennea-plantation-mk04"
+    ],
+    "module_category": "rennea",
+    "sub_techs": {
+      "alltime": {
+        "effects": [
+          {
+            "consumption": 0.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "rennea-1-hydrophile",
+            "old": "rennea-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "rennea-2-hydrophile",
+            "old": "rennea-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "rennea-3-hydrophile",
+            "old": "rennea-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "rennea-4-hydrophile",
+            "old": "rennea-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "aphid-cleaning": {
+        "effects": [
+          {
+            "new": "rennea-seeds-venom",
+            "old": "rennea-seeds",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "deadheading": {
+        "effects": [
+          {
+            "recipe": "deadhead-recycle",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "rennea-1-deadhead",
+            "old": "rennea-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "rennea-2-deadhead",
+            "old": "rennea-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "rennea-3-deadhead",
+            "old": "rennea-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "rennea-4-deadhead",
+            "old": "rennea-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "research-upgrade": {
+    "affected_entities": [
+      "research-center-mk01",
+      "research-center-mk02",
+      "research-center-mk03",
+      "research-center-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "mci": {
+        "effects": [
+          {
+            "new": "py-science-pack-4-turd",
+            "old": "py-science-pack-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "ms": {
+        "effects": [
+          {
+            "new": "py-science-pack-2-turd",
+            "old": "py-science-pack-2",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "spg": {
+        "effects": [
+          {
+            "new": "py-science-pack-3-turd",
+            "old": "py-science-pack-3",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "unstable": {
+        "effects": [
+          {
+            "new": "py-science-pack-1-turd",
+            "old": "py-science-pack-1",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "sap-upgrade": {
+    "affected_entities": [
+      "sap-extractor-mk01",
+      "sap-extractor-mk02",
+      "sap-extractor-mk03",
+      "sap-extractor-mk04"
+    ],
+    "module_category": "sap",
+    "sub_techs": {
+      "bark": {
+        "effects": [
+          {
+            "recipe": "sap-tree-mulch-mk01",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "sap-tree-mulch-mk02",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "sap-tree-mulch-mk03",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "sap-tree-mulch-mk04",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "inoculator": {
+        "effects": [
+          {
+            "recipe": "ash-sap",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "fts-reactor-with-centrifuge",
+            "old": "fts-reactor",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fts-reactor-mk02-with-centrifuge",
+            "old": "fts-reactor-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fts-reactor-mk03-with-centrifuge",
+            "old": "fts-reactor-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "fts-reactor-mk04-with-centrifuge",
+            "old": "fts-reactor-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "patch": {
+        "effects": [
+          {
+            "recipe": "nano-cellulose-sap",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "schrodinger-antelope-upgrade": {
+    "affected_entities": [
+      "antelope-enclosure-mk01"
+    ],
+    "module_category": "antelope",
+    "sub_techs": {
+      "existential-hazard": {
+        "effects": [
+          {
+            "speed": -0.1,
+            "type": "module-effects"
+          },
+          {
+            "new": "full-render-antelope-existential",
+            "old": "full-render-antelope",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "higgs-field": {
+        "effects": [
+          {
+            "recipe": "quantum-dots-folding-1",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "quantum-dots-folding-2",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "quantum-dots-folding-3",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "quantum-dots-folding-4",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "pentadimensional": {
+        "effects": [
+          {
+            "consumption": 55.55,
+            "type": "module-effects"
+          },
+          {
+            "new": "caged-antelope-1-5th-dimension",
+            "old": "caged-antelope-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-antelope-2-5th-dimension",
+            "old": "caged-antelope-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-antelope-3-5th-dimension",
+            "old": "caged-antelope-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-antelope-4-5th-dimension",
+            "old": "caged-antelope-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-antelope-5-5th-dimension",
+            "old": "caged-antelope-5",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-antelope-6-5th-dimension",
+            "old": "caged-antelope-6",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-antelope-7-5th-dimension",
+            "old": "caged-antelope-7",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-antelope-8-5th-dimension",
+            "old": "caged-antelope-8",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "scrondrix-upgrade": {
+    "affected_entities": [
+      "scrondrix-pen-mk01",
+      "scrondrix-pen-mk02",
+      "scrondrix-pen-mk03",
+      "scrondrix-pen-mk04"
+    ],
+    "module_category": "scrondrix",
+    "sub_techs": {
+      "boronb": {
+        "effects": [
+          {
+            "productivity": 1.0,
+            "speed": -0.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "Scrondrix-cub-1-boron",
+            "old": "Scrondrix-cub-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-cub-2-boron",
+            "old": "Scrondrix-cub-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-cub-3-boron",
+            "old": "Scrondrix-cub-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-cub-4-boron",
+            "old": "Scrondrix-cub-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-1-boron",
+            "old": "Scrondrix-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-2-boron",
+            "old": "Scrondrix-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-3-boron",
+            "old": "Scrondrix-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-4-boron",
+            "old": "Scrondrix-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "scrondrix-mk02-boron",
+            "old": "scrondrix-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "scrondrix-mk03-boron",
+            "old": "scrondrix-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "scrondrix-mk04-boron",
+            "old": "scrondrix-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "hspa": {
+        "effects": [
+          {
+            "new": "Scrondrix-cub-1-vegan",
+            "old": "Scrondrix-cub-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-cub-2-vegan",
+            "old": "Scrondrix-cub-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-cub-3-vegan",
+            "old": "Scrondrix-cub-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-cub-4-vegan",
+            "old": "Scrondrix-cub-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-1-vegan",
+            "old": "Scrondrix-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-2-vegan",
+            "old": "Scrondrix-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-3-vegan",
+            "old": "Scrondrix-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "Scrondrix-4-vegan",
+            "old": "Scrondrix-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "scrondrix-mk02-vegan",
+            "old": "scrondrix-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "scrondrix-mk03-vegan",
+            "old": "scrondrix-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "scrondrix-mk04-vegan",
+            "old": "scrondrix-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "neuron": {
+        "effects": [
+          {
+            "new": "scrondrix-brain-slaughterhouse-ex",
+            "old": "ex-bra-scro",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "scrondrix-experimental-treatment",
+            "old": "Caged-scrondrix-9",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "seaweed-upgrade": {
+    "affected_entities": [
+      "seaweed-crop-mk01",
+      "seaweed-crop-mk02",
+      "seaweed-crop-mk03",
+      "seaweed-crop-mk04"
+    ],
+    "module_category": "seaweed",
+    "sub_techs": {
+      "improved-pathfinding": {
+        "effects": [
+          {
+            "consumption": 0.5,
+            "speed": 1.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "seaweed-crop-mk01-with-ai",
+            "old": "seaweed-crop-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "seaweed-crop-mk02-with-ai",
+            "old": "seaweed-crop-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "seaweed-crop-mk03-with-ai",
+            "old": "seaweed-crop-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "seaweed-crop-mk04-with-ai",
+            "old": "seaweed-crop-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "precise-cutting": {
+        "effects": [
+          {
+            "also_unlocked_by_techs": true,
+            "recipe": "carbon-dust",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "slacked-lime-seaweed-recycle",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "slacked-lime-from-seaweed",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "recirculation-pump": {
+        "effects": [
+          {
+            "new": "seaweed-1-dry",
+            "old": "seaweed-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "seaweed-2-dry",
+            "old": "seaweed-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "seaweed-3-dry",
+            "old": "seaweed-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "seaweed-4-dry",
+            "old": "seaweed-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "seaweed-5-dry",
+            "old": "seaweed-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "simik-digestion-mk01": {
+    "affected_entities": [
+      "simik-den-mk01",
+      "simik-den-mk02",
+      "simik-den-mk03",
+      "simik-den-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "simik-copper": {
+        "effects": [
+          {
+            "recipe": "simik-copper",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-iron": {
+        "effects": [
+          {
+            "recipe": "simik-iron",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-quartz": {
+        "effects": [
+          {
+            "recipe": "simik-quartz",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "simik-digestion-mk02": {
+    "affected_entities": [
+      "simik-den-mk01",
+      "simik-den-mk02",
+      "simik-den-mk03",
+      "simik-den-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "simik-aluminium": {
+        "effects": [
+          {
+            "recipe": "simik-aluminium",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-coal": {
+        "effects": [
+          {
+            "recipe": "simik-coal",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-tin": {
+        "effects": [
+          {
+            "recipe": "simik-tin",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "simik-digestion-mk03": {
+    "affected_entities": [
+      "simik-den-mk01",
+      "simik-den-mk02",
+      "simik-den-mk03",
+      "simik-den-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "simik-boron": {
+        "effects": [
+          {
+            "recipe": "simik-boron",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-chromium": {
+        "effects": [
+          {
+            "recipe": "simik-chromium",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-molybdenum": {
+        "effects": [
+          {
+            "recipe": "simik-molybdenum",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "simik-digestion-mk04": {
+    "affected_entities": [
+      "simik-den-mk01",
+      "simik-den-mk02",
+      "simik-den-mk03",
+      "simik-den-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "simik-lead": {
+        "effects": [
+          {
+            "recipe": "simik-lead",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-nickel": {
+        "effects": [
+          {
+            "recipe": "simik-nickel",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-zinc": {
+        "effects": [
+          {
+            "recipe": "simik-zinc",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "simik-digestion-mk05": {
+    "affected_entities": [
+      "simik-den-mk01",
+      "simik-den-mk02",
+      "simik-den-mk03",
+      "simik-den-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "simik-nexelit": {
+        "effects": [
+          {
+            "recipe": "simik-nexelit",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-niobium": {
+        "effects": [
+          {
+            "recipe": "simik-niobium",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-titanium": {
+        "effects": [
+          {
+            "recipe": "simik-titanium",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "simik-digestion-mk06": {
+    "affected_entities": [
+      "simik-den-mk01",
+      "simik-den-mk02",
+      "simik-den-mk03",
+      "simik-den-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "simik-gold": {
+        "effects": [
+          {
+            "recipe": "simik-gold",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-silver": {
+        "effects": [
+          {
+            "recipe": "simik-silver",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "simik-uranium": {
+        "effects": [
+          {
+            "recipe": "simik-uranium",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "slaughterhouse-upgrade": {
+    "affected_entities": [
+      "slaughterhouse-mk01",
+      "slaughterhouse-mk02",
+      "slaughterhouse-mk03",
+      "slaughterhouse-mk04"
+    ],
+    "module_category": null,
+    "sub_techs": {
+      "lard-machine": {
+        "effects": [
+          {
+            "new": "full-render-zipir-lard",
+            "old": "full-render-zipir",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-dhilmoss-lard",
+            "old": "full-render-dhilmoss",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-xenos-lard",
+            "old": "full-render-xenos",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-kor-lard",
+            "old": "full-render-kor",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-auogs-lard",
+            "old": "full-render-auogs",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ex-used-auog-lard",
+            "old": "ex-used-auog",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-mukmoux-lard",
+            "old": "full-render-mukmoux",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-scrondrixs-lard",
+            "old": "full-render-scrondrixs",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-ulrics-lard",
+            "old": "full-render-ulrics",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-phagnots-lard",
+            "old": "full-render-phagnots",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-simik-lard",
+            "old": "full-render-simik",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-cottongut-lard",
+            "old": "full-render-cottongut",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-arthurian-lard",
+            "old": "full-render-arthurian",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-arqads-lard",
+            "old": "full-render-arqads",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-phadais-lard",
+            "old": "full-render-phadais",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ex-used-dingrits-lard",
+            "old": "ex-used-dingrits",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-dingrits-lard",
+            "old": "full-render-dingrits",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-kmauts-lard",
+            "old": "full-render-kmauts",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-trit-lard",
+            "old": "full-render-trit",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-vonix-lard",
+            "old": "full-render-vonix",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-vrauks-lard",
+            "old": "full-render-vrauks",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-xyhiphoe-lard",
+            "old": "full-render-xyhiphoe",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-fish-lard",
+            "old": "full-render-fish",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-num-lard",
+            "old": "full-render-num",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-zun-lard",
+            "old": "full-render-zun",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "laser-cutting": {
+        "effects": [
+          {
+            "new": "full-render-zipir-laser",
+            "old": "full-render-zipir",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-dhilmoss-laser",
+            "old": "full-render-dhilmoss",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-xenos-laser",
+            "old": "full-render-xenos",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-kor-laser",
+            "old": "full-render-kor",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-auogs-laser",
+            "old": "full-render-auogs",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ex-used-auog-laser",
+            "old": "ex-used-auog",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-mukmoux-laser",
+            "old": "full-render-mukmoux",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-scrondrixs-laser",
+            "old": "full-render-scrondrixs",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-ulrics-laser",
+            "old": "full-render-ulrics",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-phagnots-laser",
+            "old": "full-render-phagnots",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-simik-laser",
+            "old": "full-render-simik",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-cottongut-laser",
+            "old": "full-render-cottongut",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-arthurian-laser",
+            "old": "full-render-arthurian",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-arqads-laser",
+            "old": "full-render-arqads",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-phadais-laser",
+            "old": "full-render-phadais",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ex-used-dingrits-laser",
+            "old": "ex-used-dingrits",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-dingrits-laser",
+            "old": "full-render-dingrits",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-kmauts-laser",
+            "old": "full-render-kmauts",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-trit-laser",
+            "old": "full-render-trit",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-vonix-laser",
+            "old": "full-render-vonix",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-vrauks-laser",
+            "old": "full-render-vrauks",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-xyhiphoe-laser",
+            "old": "full-render-xyhiphoe",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-fish-laser",
+            "old": "full-render-fish",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-num-laser",
+            "old": "full-render-num",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-zun-laser",
+            "old": "full-render-zun",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "mercy-killing": {
+        "effects": [
+          {
+            "new": "full-render-zipir-music",
+            "old": "full-render-zipir",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-dhilmoss-music",
+            "old": "full-render-dhilmoss",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-xenos-music",
+            "old": "full-render-xenos",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-kor-music",
+            "old": "full-render-kor",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-auogs-music",
+            "old": "full-render-auogs",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ex-used-auog-music",
+            "old": "ex-used-auog",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-mukmoux-music",
+            "old": "full-render-mukmoux",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-scrondrixs-music",
+            "old": "full-render-scrondrixs",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-ulrics-music",
+            "old": "full-render-ulrics",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-phagnots-music",
+            "old": "full-render-phagnots",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-simik-music",
+            "old": "full-render-simik",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-cottongut-music",
+            "old": "full-render-cottongut",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-arthurian-music",
+            "old": "full-render-arthurian",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-arqads-music",
+            "old": "full-render-arqads",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-phadais-music",
+            "old": "full-render-phadais",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ex-used-dingrits-music",
+            "old": "ex-used-dingrits",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-dingrits-music",
+            "old": "full-render-dingrits",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-kmauts-music",
+            "old": "full-render-kmauts",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-trit-music",
+            "old": "full-render-trit",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-vonix-music",
+            "old": "full-render-vonix",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-vrauks-music",
+            "old": "full-render-vrauks",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-xyhiphoe-music",
+            "old": "full-render-xyhiphoe",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-fish-music",
+            "old": "full-render-fish",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-num-music",
+            "old": "full-render-num",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "full-render-zun-music",
+            "old": "full-render-zun",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "sponge-upgrade": {
+    "affected_entities": [
+      "sponge-culture-mk01",
+      "sponge-culture-mk02",
+      "sponge-culture-mk03",
+      "sponge-culture-mk04"
+    ],
+    "module_category": "sponge",
+    "sub_techs": {
+      "bacterial": {
+        "effects": [
+          {
+            "new": "sea-sponge-1-no-zonga",
+            "old": "sea-sponge-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "sea-sponge-2-no-zonga",
+            "old": "sea-sponge-2",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "flagellum": {
+        "effects": [
+          {
+            "recipe": "sponge-pure-sand",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "sponge-stone-brick",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "sponge-rich-clay",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "fragmentation": {
+        "effects": [
+          {
+            "new": "sea-sponge-sprouts-flagellum",
+            "old": "sea-sponge-sprouts",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "sea-sponge-sprouts-2-flagellum",
+            "old": "sea-sponge-sprouts-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "sea-sponge-sprouts-3-flagellum",
+            "old": "sea-sponge-sprouts-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "sea-sponge-sprouts-4-flagellum",
+            "old": "sea-sponge-sprouts-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "trits-upgrade": {
+    "affected_entities": [
+      "trits-reef-mk01",
+      "trits-reef-mk02",
+      "trits-reef-mk03",
+      "trits-reef-mk04"
+    ],
+    "module_category": "trits",
+    "sub_techs": {
+      "dc": {
+        "effects": [
+          {
+            "new": "trits-1-dc",
+            "old": "trits-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-2-dc",
+            "old": "trits-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-3-dc",
+            "old": "trits-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-4-dc",
+            "old": "trits-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "mgo": {
+        "effects": [
+          {
+            "new": "trits-cub-1-mgo",
+            "old": "trits-cub-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-cub-2-mgo",
+            "old": "trits-cub-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-cub-3-mgo",
+            "old": "trits-cub-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-cub-4-mgo",
+            "old": "trits-cub-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "nexelit-axis": {
+        "effects": [
+          {
+            "consumption": -0.2,
+            "productivity": 0.25,
+            "speed": 0.25,
+            "type": "module-effects"
+          },
+          {
+            "new": "trits-reef-mk01-with-nexelit",
+            "old": "trits-reef-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-reef-mk02-with-nexelit",
+            "old": "trits-reef-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-reef-mk03-with-nexelit",
+            "old": "trits-reef-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "trits-reef-mk04-with-nexelit",
+            "old": "trits-reef-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "tuuphra-upgrade": {
+    "affected_entities": [
+      "tuuphra-plantation-mk01",
+      "tuuphra-plantation-mk02",
+      "tuuphra-plantation-mk03",
+      "tuuphra-plantation-mk04"
+    ],
+    "module_category": "tuuphra",
+    "sub_techs": {
+      "fi": {
+        "effects": [
+          {
+            "consumption": 0.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "tuuphra-seeds-with-water",
+            "old": "tuuphra-seeds",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "fungicide": {
+        "effects": [
+          {
+            "pollution": 2.0,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "alcl3",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "fungicide",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "tuuphra-1-fungicide",
+            "old": "tuuphra-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "tuuphra-2-fungicide",
+            "old": "tuuphra-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "tuuphra-3-fungicide",
+            "old": "tuuphra-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "tuuphra-4-fungicide",
+            "old": "tuuphra-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "tr": {
+        "effects": [
+          {
+            "recipe": "tuuphra-grease",
+            "type": "unlock-recipe"
+          }
+        ]
+      }
+    }
+  },
+  "ulric-upgrade": {
+    "affected_entities": [
+      "ulric-corral-mk01",
+      "ulric-corral-mk02",
+      "ulric-corral-mk03",
+      "ulric-corral-mk04"
+    ],
+    "module_category": "ulric",
+    "sub_techs": {
+      "dummy-ulric": {
+        "effects": [
+          {
+            "recipe": "noooo-dont-turn-that-horse-into-glue",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "heated-pads": {
+        "effects": [
+          {
+            "productivity": 0.15,
+            "speed": 0.15,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "saddle",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "saddle-b",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "ulric-cub-1-saddle",
+            "old": "ulric-cub-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ulric-cub-2-saddle",
+            "old": "ulric-cub-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ulric-cub-3-saddle",
+            "old": "ulric-cub-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ulric-cub-4-saddle",
+            "old": "ulric-cub-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "scraping-bots": {
+        "effects": [
+          {
+            "new": "ulric-1-manure",
+            "old": "ulric-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ulric-2-manure",
+            "old": "ulric-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ulric-3-manure",
+            "old": "ulric-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "ulric-4-manure",
+            "old": "ulric-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "vonix-upgrade": {
+    "affected_entities": [
+      "vonix-den-mk01",
+      "vonix-den-mk02",
+      "vonix-den-mk03",
+      "vonix-den-mk04"
+    ],
+    "module_category": "vonix",
+    "sub_techs": {
+      "dermal": {
+        "effects": [
+          {
+            "productivity": 0.35,
+            "speed": 1.0,
+            "type": "module-effects"
+          },
+          {
+            "new": "vonix-den-mk01-free",
+            "old": "vonix-den-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vonix-den-mk02-free",
+            "old": "vonix-den-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vonix-den-mk03-free",
+            "old": "vonix-den-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "recipe": "vonix-den-mk04-free",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "evoa": {
+        "effects": [
+          {
+            "speed": 1.0,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "vonix-direct-raising",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "uge": {
+        "effects": [
+          {
+            "new": "vonix-raising-1-cancer",
+            "old": "vonix-raising-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vonix-raising-2-cancer",
+            "old": "vonix-raising-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vonix-raising-3-cancer",
+            "old": "vonix-raising-3",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "vrauks-upgrade": {
+    "affected_entities": [
+      "vrauks-paddock-mk01",
+      "vrauks-paddock-mk02",
+      "vrauks-paddock-mk03",
+      "vrauks-paddock-mk04"
+    ],
+    "module_category": "vrauks",
+    "sub_techs": {
+      "cyanic-recycling": {
+        "effects": [
+          {
+            "recipe": "ammonia-from-cyanic",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "natural-cycle": {
+        "effects": [
+          {
+            "consumption": -0.5,
+            "productivity": 0.15,
+            "speed": -0.25,
+            "type": "module-effects"
+          },
+          {
+            "new": "vrauks-paddock-mk01-with-lamp",
+            "old": "vrauks-paddock-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-paddock-mk02-with-lamp",
+            "old": "vrauks-paddock-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-paddock-mk03-with-lamp",
+            "old": "vrauks-paddock-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-paddock-mk04-with-lamp",
+            "old": "vrauks-paddock-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "reuse-water": {
+        "effects": [
+          {
+            "new": "vrauks-1-no-water",
+            "old": "vrauks-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-2-no-water",
+            "old": "vrauks-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-3-no-water",
+            "old": "vrauks-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-4-no-water",
+            "old": "vrauks-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-5-no-water",
+            "old": "vrauks-5",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-cocoon-1-no-water",
+            "old": "vrauks-cocoon-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-cocoon-2-no-water",
+            "old": "vrauks-cocoon-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-cocoon-3-no-water",
+            "old": "vrauks-cocoon-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-cocoon-4-no-water",
+            "old": "vrauks-cocoon-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "vrauks-cocoon-5-no-water",
+            "old": "vrauks-cocoon-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "wood-processing-unit-upgrade": {
+    "affected_entities": [
+      "wpu-mk01",
+      "wpu-mk02",
+      "wpu-mk03",
+      "wpu-mk04"
+    ],
+    "module_category": "sawblade",
+    "sub_techs": {
+      "biosynthetic-nylon": {
+        "effects": [
+          {
+            "recipe": "biosynthetic-nylon",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "carbonefarious": {
+        "effects": [
+          {
+            "new": "wood-seedling-turd",
+            "old": "wood-seedling",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "wood-seedling-mk02-turd",
+            "old": "wood-seedling-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "wood-seedling-mk03-turd",
+            "old": "wood-seedling-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "wood-seedling-mk04-turd",
+            "old": "wood-seedling-mk04",
+            "type": "recipe-replacement"
+          },
+          {
+            "recipe": "lacquer-resin",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "lacquer-resin-to-formica",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "phenolicboard-with-laquer",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "high-distillate-to-anthracene-oil",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "sawblades": {
+        "effects": [
+          {
+            "recipe": "py-sawblade-module-mk01",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "py-sawblade-module-mk02",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "py-sawblade-module-mk03",
+            "type": "unlock-recipe"
+          },
+          {
+            "recipe": "py-sawblade-module-mk04",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "wpu-mk01-turd",
+            "old": "wpu-mk01",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "wpu-mk02-turd",
+            "old": "wpu-mk02",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "wpu-mk03-turd",
+            "old": "wpu-mk03",
+            "type": "machine-replacement"
+          },
+          {
+            "new": "wpu-mk04-turd",
+            "old": "wpu-mk04",
+            "type": "machine-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "xeno-upgrade": {
+    "affected_entities": [
+      "xenopen-mk01",
+      "xenopen-mk02",
+      "xenopen-mk03",
+      "xenopen-mk04"
+    ],
+    "module_category": "xeno",
+    "sub_techs": {
+      "ap": {
+        "effects": [
+          {
+            "new": "caged-xeno-1-dna-polymerase",
+            "old": "caged-xeno-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-xeno-2-dna-polymerase",
+            "old": "caged-xeno-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-xeno-3-dna-polymerase",
+            "old": "caged-xeno-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "caged-xeno-4-dna-polymerase",
+            "old": "caged-xeno-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "herm": {
+        "effects": [
+          {
+            "consumption": 2.0,
+            "productivity": 1.0,
+            "speed": 1.0,
+            "type": "module-effects"
+          },
+          {
+            "recipe": "xeno-rc-breeding",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "xeno-egg-1-cheap",
+            "old": "xeno-egg-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xeno-egg-2-cheap",
+            "old": "xeno-egg-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xeno-egg-3-cheap",
+            "old": "xeno-egg-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xeno-egg-4-cheap",
+            "old": "xeno-egg-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "hive": {
+        "effects": [
+          {
+            "consumption": 6.66,
+            "productivity": 6.66,
+            "speed": -0.95,
+            "type": "module-effects"
+          }
+        ]
+      }
+    }
+  },
+  "xyhiphoe-upgrade": {
+    "affected_entities": [
+      "xyhiphoe-pool-mk01",
+      "xyhiphoe-pool-mk02",
+      "xyhiphoe-pool-mk03",
+      "xyhiphoe-pool-mk04"
+    ],
+    "module_category": "xyhiphoe",
+    "sub_techs": {
+      "reuse-ev": {
+        "effects": [
+          {
+            "new": "xyhiphoe-cub-1-acetone",
+            "old": "xyhiphoe-cub-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xyhiphoe-cub-2-acetone",
+            "old": "xyhiphoe-cub-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xyhiphoe-cub-3-acetone",
+            "old": "xyhiphoe-cub-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xyhiphoe-cub-4-acetone",
+            "old": "xyhiphoe-cub-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "rst": {
+        "effects": [
+          {
+            "recipe": "xyhiphoe-single",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "temp-c": {
+        "effects": [
+          {
+            "new": "xyhiphoe-1-hot-cold",
+            "old": "xyhiphoe-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xyhiphoe-2-hot-cold",
+            "old": "xyhiphoe-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xyhiphoe-3-hot-cold",
+            "old": "xyhiphoe-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "xyhiphoe-4-hot-cold",
+            "old": "xyhiphoe-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "yaedols-upgrade": {
+    "affected_entities": [
+      "yaedols-culture-mk01",
+      "yaedols-culture-mk02",
+      "yaedols-culture-mk03",
+      "yaedols-culture-mk04"
+    ],
+    "module_category": "yaedols",
+    "sub_techs": {
+      "duct": {
+        "effects": [
+          {
+            "new": "yaedols-1-hot-air",
+            "old": "yaedols-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yaedols-2-hot-air",
+            "old": "yaedols-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yaedols-3-hot-air",
+            "old": "yaedols-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yaedols-4-hot-air",
+            "old": "yaedols-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "humidity-control": {
+        "effects": [
+          {
+            "recipe": "yaedols-spore-4",
+            "type": "unlock-recipe"
+          }
+        ]
+      },
+      "sub-s": {
+        "effects": [
+          {
+            "productivity": 0.2,
+            "speed": 0.1,
+            "type": "module-effects"
+          },
+          {
+            "new": "yaedols-spores-coke-oven-gas",
+            "old": "yaedols-spores",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yaedols-spore-mk02-coke-oven-gas",
+            "old": "yaedols-spore-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yaedols-spore-mk03-coke-oven-gas",
+            "old": "yaedols-spore-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yaedols-spore-mk04-coke-oven-gas",
+            "old": "yaedols-spore-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "yotoi-upgrade": {
+    "affected_entities": [
+      "yotoi-aloe-orchard-mk01",
+      "yotoi-aloe-orchard-mk02",
+      "yotoi-aloe-orchard-mk03",
+      "yotoi-aloe-orchard-mk04"
+    ],
+    "module_category": "yotoi",
+    "sub_techs": {
+      "cryopreservation": {
+        "effects": [
+          {
+            "new": "yotoi-seeds-cold",
+            "old": "yotoi-seeds",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "harvest": {
+        "effects": [
+          {
+            "new": "yotoi-1-free-leaves",
+            "old": "yotoi-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-2-free-leaves",
+            "old": "yotoi-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-3-free-leaves",
+            "old": "yotoi-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-4-free-leaves",
+            "old": "yotoi-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "nutrinet": {
+        "effects": [
+          {
+            "recipe": "nutrient",
+            "type": "unlock-recipe"
+          },
+          {
+            "new": "yotoi-aloe-orchard-mk01-with-nutrient",
+            "old": "yotoi-aloe-orchard-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-aloe-orchard-mk02-with-nutrient",
+            "old": "yotoi-aloe-orchard-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-aloe-orchard-mk03-with-nutrient",
+            "old": "yotoi-aloe-orchard-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-aloe-orchard-mk04-with-nutrient",
+            "old": "yotoi-aloe-orchard-mk04",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-2-nutrient",
+            "old": "yotoi-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-3-nutrient",
+            "old": "yotoi-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-4-nutrient",
+            "old": "yotoi-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-fruit-2-nutrient",
+            "old": "yotoi-fruit-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-fruit-3-nutrient",
+            "old": "yotoi-fruit-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "yotoi-fruit-4-nutrient",
+            "old": "yotoi-fruit-4",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "zipir-upgrade": {
+    "affected_entities": [
+      "zipir-reef-mk01",
+      "zipir-reef-mk02",
+      "zipir-reef-mk03",
+      "zipir-reef-mk04"
+    ],
+    "module_category": "zipir",
+    "sub_techs": {
+      "hatchery": {
+        "effects": [
+          {
+            "consumption": -0.4,
+            "speed": 0.15,
+            "type": "module-effects"
+          },
+          {
+            "new": "zipir1-pyvoid-hatchery",
+            "old": "zipir1-pyvoid",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-reef-mk01-with-rc",
+            "old": "zipir-reef-mk01",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-reef-mk02-with-rc",
+            "old": "zipir-reef-mk02",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-reef-mk03-with-rc",
+            "old": "zipir-reef-mk03",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-reef-mk04-with-rc",
+            "old": "zipir-reef-mk04",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "sr": {
+        "effects": [
+          {
+            "new": "zipir-eggs-1-trits-gen",
+            "old": "zipir-eggs-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-eggs-2-trits-gen",
+            "old": "zipir-eggs-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-eggs-3-trits-gen",
+            "old": "zipir-eggs-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-eggs-4-trits-gen",
+            "old": "zipir-eggs-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-eggs-5-trits-gen",
+            "old": "zipir-eggs-5",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "suicide": {
+        "effects": [
+          {
+            "new": "zipir-a-1-suicide",
+            "old": "zipir-a-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-a-2-suicide",
+            "old": "zipir-a-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-a-3-suicide",
+            "old": "zipir-a-3",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-a-4-suicide",
+            "old": "zipir-a-4",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-a-5-suicide",
+            "old": "zipir-a-5",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zipir-a-6-suicide",
+            "old": "zipir-a-6",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  },
+  "zungror-upgrade": {
+    "affected_entities": [
+      "zungror-lair-mk01",
+      "zungror-lair-mk02",
+      "zungror-lair-mk03",
+      "zungror-lair-mk04"
+    ],
+    "module_category": "zungror",
+    "sub_techs": {
+      "genooscillation": {
+        "effects": [
+          {
+            "consumption": 5.0,
+            "speed": 5.0,
+            "type": "module-effects"
+          },
+          {
+            "new": "vsk-duplicated",
+            "old": "vsk",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "geooxidation": {
+        "effects": [
+          {
+            "productivity": 1.0,
+            "speed": 0.5,
+            "type": "module-effects"
+          },
+          {
+            "new": "zungror-with-yaedols-codex",
+            "old": "zungror",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zungror-cocoon-1-rich-clay",
+            "old": "zungror-cocoon-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zungror-cocoon-2-rich-clay",
+            "old": "zungror-cocoon-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zungror-cocoon-3-rich-clay",
+            "old": "zungror-cocoon-3",
+            "type": "recipe-replacement"
+          }
+        ]
+      },
+      "oviduct-bombardment": {
+        "effects": [
+          {
+            "new": "pre-fiber-1-buffed",
+            "old": "pre-fiber-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zungror-raising-1-with-funny-rock",
+            "old": "zungror-raising-1",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zungror-raising-2-with-funny-rock",
+            "old": "zungror-raising-2",
+            "type": "recipe-replacement"
+          },
+          {
+            "new": "zungror-raising-3-with-funny-rock",
+            "old": "zungror-raising-3",
+            "type": "recipe-replacement"
+          }
+        ]
+      }
+    }
+  }
+}
